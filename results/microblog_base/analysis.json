@@ -1,0 +1,145 @@
+{
+ "endpoints": {
+  "http://127.0.0.1:5001/auth/login": "auth.login",
+  "http://127.0.0.1:5001/auth/login?next=%2Findex": "auth.login",
+  "http://127.0.0.1:5001/follow/john": "main.follow",
+  "http://127.0.0.1:5001/follow/susan": "main.follow",
+  "http://127.0.0.1/auth/login": "auth.login",
+  "http://127.0.0.1/messages": "main.messages",
+  "http://127.0.0.1/auth/logout": "auth.logout",
+  "http://127.0.0.1:5001/send_message/john": "main.send_message",
+  "http://127.0.0.1:5001/index": "main.index",
+  "http://127.0.0.1/user/susan": "main.user",
+  "http://127.0.0.1:5001/user/susan": "main.user",
+  "http://127.0.0.1:5001/user/john": "main.user",
+  "http://127.0.0.1:5001/unfollow/john": "main.unfollow",
+  "http://127.0.0.1/explore": "main.explore",
+  "http://127.0.0.1:5001/auth/register": "auth.register",
+  "http://127.0.0.1/index": "main.index",
+  "http://127.0.0.1:5001/explore": "main.explore",
+  "http://127.0.0.1:5001/auth/logout": "auth.logout",
+  "http://127.0.0.1/user/john": "main.user",
+  "http://127.0.0.1:5001/messages": "main.messages",
+  "http://127.0.0.1:5001/edit_profile": "main.edit_profile",
+  "http://127.0.0.1:5001/auth/reset_password_request": "auth.reset_password_request"
+ },
+ "artefacts": {
+  "main.user": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/_post.html",
+   "app/templates/base.html",
+   "app/templates/user.html"
+  ],
+  "main.index": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/search.py",
+   "app/templates/_post.html",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html",
+   "app/templates/index.html"
+  ],
+  "main.explore": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/_post.html",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html",
+   "app/templates/index.html"
+  ],
+  "main.messages": [
+   "app/__init__.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/_post.html",
+   "app/templates/base.html",
+   "app/templates/messages.html"
+  ],
+  "main.edit_profile": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html",
+   "app/templates/edit_profile.html"
+  ],
+  "main.send_message": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html",
+   "app/templates/send_message.html"
+  ],
+  "auth.register": [
+   "app/__init__.py",
+   "app/auth/forms.py",
+   "app/auth/routes.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/auth/register.html",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html"
+  ],
+  "auth.login": [
+   "app/__init__.py",
+   "app/auth/routes.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py",
+   "app/templates/auth/login.html",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html"
+  ],
+  "auth.reset_password_request": [
+   "app/__init__.py",
+   "app/auth/routes.py",
+   "app/main/routes.py",
+   "app/templates/auth/reset_password_request.html",
+   "app/templates/base.html",
+   "app/templates/bootstrap_wtf.html"
+  ],
+  "main.follow": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py"
+  ],
+  "main.unfollow": [
+   "app/__init__.py",
+   "app/main/forms.py",
+   "app/main/routes.py",
+   "app/models.py"
+  ],
+  "auth.logout": [
+   "app/__init__.py",
+   "app/auth/routes.py",
+   "app/main/routes.py"
+  ]
+ },
+ "startup_only": [
+  "app/api/__init__.py",
+  "app/api/auth.py",
+  "app/api/errors.py",
+  "app/api/tokens.py",
+  "app/api/users.py",
+  "app/auth/__init__.py",
+  "app/auth/email.py",
+  "app/cli.py",
+  "app/email.py",
+  "app/errors/__init__.py",
+  "app/errors/handlers.py",
+  "app/main/__init__.py",
+  "app/tasks.py",
+  "app/translate.py"
+ ]
+}

@@ -1,0 +1,676 @@
+{
+ "test": "test_user_settings",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [
+    "next:hidden",
+    "password:password",
+    "username:text"
+   ],
+   "nav": [],
+   "tags": [
+    "a",
+    "button",
+    "div",
+    "form",
+    "h1",
+    "i",
+    "img",
+    "input",
+    "label",
+    "span"
+   ],
+   "title": "Baby Buddy",
+   "url": "http://127.0.0.1:5003/login/",
+   "action": "open",
+   "label": "http://127.0.0.1:5003/login/",
+   "target": "http://127.0.0.1:5003/login/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Dashboard",
+     "/dashboard/"
+    ],
+    [
+     "Timeline",
+     "/timeline/"
+    ],
+    [
+     "Children",
+     "#"
+    ],
+    [
+     "Children",
+     "/children/"
+    ],
+    [
+     "Child",
+     "/children/add/"
+    ],
+    [
+     "Notes",
+     "/notes/"
+    ],
+    [
+     "Note",
+     "/notes/add/"
+    ],
+    [
+     "Measurements",
+     "#"
+    ],
+    [
+     "BMI",
+     "/bmi/"
+    ],
+    [
+     "BMI entry",
+     "/bmi/add/"
+    ],
+    [
+     "Head Circumference",
+     "/head-circumference/"
+    ],
+    [
+     "Head Circumference entry",
+     "/head-circumference/add/"
+    ],
+    [
+     "Height",
+     "/height/"
+    ],
+    [
+     "Height entry",
+     "/height/add/"
+    ],
+    [
+     "Temperature",
+     "/temperature/"
+    ],
+    [
+     "Temperature reading",
+     "/temperature/add/"
+    ],
+    [
+     "Weight",
+     "/weight/"
+    ],
+    [
+     "Weight entry",
+     "/weight/add/"
+    ],
+    [
+     "Activities",
+     "#"
+    ],
+    [
+     "Changes",
+     "/changes/"
+    ],
+    [
+     "Change",
+     "/changes/add/"
+    ],
+    [
+     "Feedings",
+     "/feedings/"
+    ],
+    [
+     "Feeding",
+     "/feedings/add/"
+    ],
+    [
+     "Bottle Feeding",
+     "/feedings/bottle/add/"
+    ],
+    [
+     "Medication",
+     "/medication/"
+    ],
+    [
+     "Medication",
+     "/medication/add/"
+    ],
+    [
+     "Pumping",
+     "/pumping/"
+    ],
+    [
+     "Pumping entry",
+     "/pumping/add/"
+    ],
+    [
+     "Sleep",
+     "/sleep/"
+    ],
+    [
+     "Sleep entry",
+     "/sleep/add/"
+    ],
+    [
+     "Tummy Time",
+     "/tummy-time/"
+    ],
+    [
+     "Tummy Time entry",
+     "/tummy-time/add/"
+    ],
+    [
+     "Timers",
+     "#"
+    ],
+    [
+     "Start Timer",
+     "/timers/add/"
+    ],
+    [
+     "View Timers",
+     "/timers/"
+    ],
+    [
+     "Nap timer",
+     "/timers/1/"
+    ],
+    [
+     "admin",
+     "#"
+    ],
+    [
+     "Settings",
+     "/user/settings/"
+    ],
+    [
+     "Password",
+     "/user/password/"
+    ],
+    [
+     "Add a device",
+     "/user/add-device/"
+    ],
+    [
+     "API Browser",
+     "/api/"
+    ],
+    [
+     "Settings",
+     "/settings/"
+    ],
+    [
+     "Tags",
+     "/tags/"
+    ],
+    [
+     "Users",
+     "/users/"
+    ],
+    [
+     "Database Admin",
+     "/admin/"
+    ],
+    [
+     "Source Code",
+     "https://github.com/babybuddy/babybuddy"
+    ],
+    [
+     "Chat / Support",
+     "https://gitter.im/babybuddy/Lobby"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "em",
+    "i",
+    "p",
+    "small",
+    "span",
+    "strong",
+    "ul"
+   ],
+   "title": "Dashboard - Baby Test | Baby Buddy",
+   "url": "http://127.0.0.1:5003/children/baby-test/dashboard/",
+   "action": "click",
+   "label": "Login",
+   "target": "http://127.0.0.1:5003/login/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Dashboard",
+     "/dashboard/"
+    ],
+    [
+     "Timeline",
+     "/timeline/"
+    ],
+    [
+     "Children",
+     "#"
+    ],
+    [
+     "Children",
+     "/children/"
+    ],
+    [
+     "Child",
+     "/children/add/"
+    ],
+    [
+     "Notes",
+     "/notes/"
+    ],
+    [
+     "Note",
+     "/notes/add/"
+    ],
+    [
+     "Measurements",
+     "#"
+    ],
+    [
+     "BMI",
+     "/bmi/"
+    ],
+    [
+     "BMI entry",
+     "/bmi/add/"
+    ],
+    [
+     "Head Circumference",
+     "/head-circumference/"
+    ],
+    [
+     "Head Circumference entry",
+     "/head-circumference/add/"
+    ],
+    [
+     "Height",
+     "/height/"
+    ],
+    [
+     "Height entry",
+     "/height/add/"
+    ],
+    [
+     "Temperature",
+     "/temperature/"
+    ],
+    [
+     "Temperature reading",
+     "/temperature/add/"
+    ],
+    [
+     "Weight",
+     "/weight/"
+    ],
+    [
+     "Weight entry",
+     "/weight/add/"
+    ],
+    [
+     "Activities",
+     "#"
+    ],
+    [
+     "Changes",
+     "/changes/"
+    ],
+    [
+     "Change",
+     "/changes/add/"
+    ],
+    [
+     "Feedings",
+     "/feedings/"
+    ],
+    [
+     "Feeding",
+     "/feedings/add/"
+    ],
+    [
+     "Bottle Feeding",
+     "/feedings/bottle/add/"
+    ],
+    [
+     "Medication",
+     "/medication/"
+    ],
+    [
+     "Medication",
+     "/medication/add/"
+    ],
+    [
+     "Pumping",
+     "/pumping/"
+    ],
+    [
+     "Pumping entry",
+     "/pumping/add/"
+    ],
+    [
+     "Sleep",
+     "/sleep/"
+    ],
+    [
+     "Sleep entry",
+     "/sleep/add/"
+    ],
+    [
+     "Tummy Time",
+     "/tummy-time/"
+    ],
+    [
+     "Tummy Time entry",
+     "/tummy-time/add/"
+    ],
+    [
+     "Timers",
+     "#"
+    ],
+    [
+     "Start Timer",
+     "/timers/add/"
+    ],
+    [
+     "View Timers",
+     "/timers/"
+    ],
+    [
+     "Nap timer",
+     "/timers/1/"
+    ],
+    [
+     "admin",
+     "#"
+    ],
+    [
+     "Settings",
+     "/user/settings/"
+    ],
+    [
+     "Password",
+     "/user/password/"
+    ],
+    [
+     "Add a device",
+     "/user/add-device/"
+    ],
+    [
+     "API Browser",
+     "/api/"
+    ],
+    [
+     "Settings",
+     "/settings/"
+    ],
+    [
+     "Tags",
+     "/tags/"
+    ],
+    [
+     "Users",
+     "/users/"
+    ],
+    [
+     "Database Admin",
+     "/admin/"
+    ],
+    [
+     "Source Code",
+     "https://github.com/babybuddy/babybuddy"
+    ],
+    [
+     "Chat / Support",
+     "https://gitter.im/babybuddy/Lobby"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "em",
+    "i",
+    "p",
+    "small",
+    "span",
+    "strong",
+    "ul"
+   ],
+   "title": "Dashboard - Baby Test | Baby Buddy",
+   "url": "http://127.0.0.1:5003/children/baby-test/dashboard/#",
+   "action": "click",
+   "label": "admin",
+   "target": "http://127.0.0.1:5003/children/baby-test/dashboard/#",
+   "user": "admin"
+  },
+  {
+   "inputs": [
+    "dashboard_hide_age:select-one",
+    "dashboard_hide_empty:checkbox",
+    "dashboard_refresh_rate:select-one",
+    "email:email",
+    "first_name:text",
+    "language:select-one",
+    "last_name:text",
+    "next:hidden",
+    "pagination_count:select-one",
+    "timezone:select-one"
+   ],
+   "nav": [
+    [
+     "Dashboard",
+     "/dashboard/"
+    ],
+    [
+     "Timeline",
+     "/timeline/"
+    ],
+    [
+     "Children",
+     "#"
+    ],
+    [
+     "Children",
+     "/children/"
+    ],
+    [
+     "Child",
+     "/children/add/"
+    ],
+    [
+     "Notes",
+     "/notes/"
+    ],
+    [
+     "Note",
+     "/notes/add/"
+    ],
+    [
+     "Measurements",
+     "#"
+    ],
+    [
+     "BMI",
+     "/bmi/"
+    ],
+    [
+     "BMI entry",
+     "/bmi/add/"
+    ],
+    [
+     "Head Circumference",
+     "/head-circumference/"
+    ],
+    [
+     "Head Circumference entry",
+     "/head-circumference/add/"
+    ],
+    [
+     "Height",
+     "/height/"
+    ],
+    [
+     "Height entry",
+     "/height/add/"
+    ],
+    [
+     "Temperature",
+     "/temperature/"
+    ],
+    [
+     "Temperature reading",
+     "/temperature/add/"
+    ],
+    [
+     "Weight",
+     "/weight/"
+    ],
+    [
+     "Weight entry",
+     "/weight/add/"
+    ],
+    [
+     "Activities",
+     "#"
+    ],
+    [
+     "Changes",
+     "/changes/"
+    ],
+    [
+     "Change",
+     "/changes/add/"
+    ],
+    [
+     "Feedings",
+     "/feedings/"
+    ],
+    [
+     "Feeding",
+     "/feedings/add/"
+    ],
+    [
+     "Bottle Feeding",
+     "/feedings/bottle/add/"
+    ],
+    [
+     "Medication",
+     "/medication/"
+    ],
+    [
+     "Medication",
+     "/medication/add/"
+    ],
+    [
+     "Pumping",
+     "/pumping/"
+    ],
+    [
+     "Pumping entry",
+     "/pumping/add/"
+    ],
+    [
+     "Sleep",
+     "/sleep/"
+    ],
+    [
+     "Sleep entry",
+     "/sleep/add/"
+    ],
+    [
+     "Tummy Time",
+     "/tummy-time/"
+    ],
+    [
+     "Tummy Time entry",
+     "/tummy-time/add/"
+    ],
+    [
+     "Timers",
+     "#"
+    ],
+    [
+     "Start Timer",
+     "/timers/add/"
+    ],
+    [
+     "View Timers",
+     "/timers/"
+    ],
+    [
+     "Nap timer",
+     "/timers/1/"
+    ],
+    [
+     "admin",
+     "#"
+    ],
+    [
+     "Settings",
+     "/user/settings/"
+    ],
+    [
+     "Password",
+     "/user/password/"
+    ],
+    [
+     "Add a device",
+     "/user/add-device/"
+    ],
+    [
+     "API Browser",
+     "/api/"
+    ],
+    [
+     "Settings",
+     "/settings/"
+    ],
+    [
+     "Tags",
+     "/tags/"
+    ],
+    [
+     "Users",
+     "/users/"
+    ],
+    [
+     "Database Admin",
+     "/admin/"
+    ],
+    [
+     "Source Code",
+     "https://github.com/babybuddy/babybuddy"
+    ],
+    [
+     "Chat / Support",
+     "https://gitter.im/babybuddy/Lobby"
+    ]
+   ],
+   "tags": [
+    "button",
+    "div",
+    "fieldset",
+    "form",
+    "h1",
+    "input",
+    "label",
+    "legend",
+    "option",
+    "samp",
+    "select",
+    "small"
+   ],
+   "title": "User Settings",
+   "url": "http://127.0.0.1:5003/user/settings/",
+   "action": "click",
+   "label": "Settings",
+   "target": "http://127.0.0.1:5003/user/settings/",
+   "user": "admin"
+  }
+ ]
+}

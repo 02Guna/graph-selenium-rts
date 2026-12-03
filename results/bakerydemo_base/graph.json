@@ -1,0 +1,1747 @@
+{
+ "nodes": [
+  {
+   "id": "v0",
+   "key": "page:HomePage#a3c529",
+   "endpoint": "page:HomePage",
+   "title": "Welcome to the Wagtail Bakery!",
+   "files": [
+    "bakerydemo/base/templatetags/__init__.py",
+    "bakerydemo/base/templatetags/gallery_tags.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/home_page.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/card/listing-card.html",
+    "bakerydemo/templates/includes/card/location-card.html",
+    "bakerydemo/templates/includes/card/picture-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v1",
+   "key": "page:BlogIndexPage#cbf4dd",
+   "endpoint": "page:BlogIndexPage",
+   "title": "Blog",
+   "files": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/blog/blog_index_page.html",
+    "bakerydemo/templates/includes/card/blog-listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v2",
+   "key": "page:BlogIndexPage:route#d17cfb",
+   "endpoint": "page:BlogIndexPage:route",
+   "title": "Blog",
+   "files": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blog/blog_index_page.html",
+    "bakerydemo/templates/includes/card/blog-listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v3",
+   "key": "page:BlogPage#288974",
+   "endpoint": "page:BlogPage",
+   "title": "The Great Icelandic Baking Show",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-blog.html",
+    "bakerydemo/templates/blocks/captioned_image_block.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/blog/blog_page.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v4",
+   "key": "page:BreadPage#c6ffcf",
+   "endpoint": "page:BreadPage",
+   "title": "Anpan",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/breads/bread_page.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v5",
+   "key": "page:BreadsIndexPage#7dc599",
+   "endpoint": "page:BreadsIndexPage",
+   "title": "Breads",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/breads/breads_index_page.html",
+    "bakerydemo/templates/includes/card/listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v6",
+   "key": "page:FormPage#afe671",
+   "endpoint": "page:FormPage",
+   "title": "Contact Us",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/form_page_landing.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v7",
+   "key": "page:FormPage#f54758",
+   "endpoint": "page:FormPage",
+   "title": "Contact Us",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/form_page_landing.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v8",
+   "key": "page:GalleryPage#1f129f",
+   "endpoint": "page:GalleryPage",
+   "title": "Gallery",
+   "files": [
+    "bakerydemo/base/templatetags/gallery_tags.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/gallery_page.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/gallery.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v9",
+   "key": "page:LocationPage#39a145",
+   "endpoint": "page:LocationPage",
+   "title": "Reykjavik",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/locations/location_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v10",
+   "key": "page:LocationsIndexPage#d492e0",
+   "endpoint": "page:LocationsIndexPage",
+   "title": "Locations",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/includes/card/picture-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/locations/locations_index_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v11",
+   "key": "page:RecipeIndexPage#2efdf8",
+   "endpoint": "page:RecipeIndexPage",
+   "title": "Recipes",
+   "files": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/recipes/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/includes/card/blog-listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/recipes/recipe_index_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v12",
+   "key": "page:RecipePage#51cbdb",
+   "endpoint": "page:RecipePage",
+   "title": "Hot Cross Bun",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/recipes/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-blog.html",
+    "bakerydemo/templates/blocks/heading_block.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/blocks/recipe_step_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/recipes/recipe_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v13",
+   "key": "page:StandardPage#73cf8d",
+   "endpoint": "page:StandardPage",
+   "title": "About",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/base/standard_page.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v14",
+   "key": "search#bad157",
+   "endpoint": "search",
+   "title": "Search results",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/search/search_results.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v15",
+   "key": "search#f54758",
+   "endpoint": "search",
+   "title": "Search results",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/search/search_results.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "id": "v16",
+   "key": "wagtailadmin_explore_root#dfddb4",
+   "endpoint": "wagtailadmin_explore_root",
+   "title": "Exploring: Root",
+   "files": []
+  },
+  {
+   "id": "v17",
+   "key": "wagtailadmin_home#84bf43",
+   "endpoint": "wagtailadmin_home",
+   "title": "The Wagtail Bakery",
+   "files": [
+    "bakerydemo/base/models.py"
+   ]
+  },
+  {
+   "id": "v18",
+   "key": "wagtailadmin_login#d2d048",
+   "endpoint": "wagtailadmin_login",
+   "title": "Sign in to Wagtail",
+   "files": [
+    "bakerydemo/base/wagtail_hooks.py"
+   ]
+  },
+  {
+   "id": "v19",
+   "key": "wagtailadmin_login#3eb388",
+   "endpoint": "wagtailadmin_login",
+   "title": "Sign in to Wagtail",
+   "files": [
+    "bakerydemo/base/wagtail_hooks.py"
+   ]
+  },
+  {
+   "id": "v20",
+   "key": "wagtailforms:index#c494fc",
+   "endpoint": "wagtailforms:index",
+   "title": "Forms",
+   "files": [
+    "bakerydemo/base/models.py"
+   ]
+  },
+  {
+   "id": "v21",
+   "key": "wagtailsnippets_breads_breadtype:edit#9227e1",
+   "endpoint": "wagtailsnippets_breads_breadtype:edit",
+   "title": "Editing: Buckwheat bread - Wagtail",
+   "files": [
+    "bakerydemo/breads/models.py"
+   ]
+  },
+  {
+   "id": "v22",
+   "key": "wagtailsnippets_breads_breadtype:list#396288",
+   "endpoint": "wagtailsnippets_breads_breadtype:list",
+   "title": "Bread types",
+   "files": [
+    "bakerydemo/breads/models.py"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "v0",
+   "target": "v13",
+   "label": "About",
+   "kind": "test",
+   "endpoint": "page:StandardPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/base/standard_page.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "test",
+   "endpoint": "page:BlogIndexPage",
+   "files": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/blog/blog_index_page.html",
+    "bakerydemo/templates/includes/card/blog-listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "test",
+   "endpoint": "page:BreadsIndexPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/breads/breads_index_page.html",
+    "bakerydemo/templates/includes/card/listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "test",
+   "endpoint": "page:FormPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/form_page_landing.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "test",
+   "endpoint": "page:GalleryPage",
+   "files": [
+    "bakerydemo/base/templatetags/gallery_tags.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/gallery_page.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/gallery.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "test",
+   "endpoint": "page:LocationsIndexPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/includes/card/picture-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/locations/locations_index_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "test",
+   "endpoint": "page:RecipeIndexPage",
+   "files": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/recipes/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-index.html",
+    "bakerydemo/templates/includes/card/blog-listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/recipes/recipe_index_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v14",
+   "label": "Search",
+   "kind": "test",
+   "endpoint": "search",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/search/search_results.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v15",
+   "label": "Search",
+   "kind": "test",
+   "endpoint": "search",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/search/views.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/search/search_results.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v1",
+   "target": "v3",
+   "label": "The Great Icelandic Baking Show",
+   "kind": "test",
+   "endpoint": "page:BlogPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-blog.html",
+    "bakerydemo/templates/blocks/captioned_image_block.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/blog/blog_page.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v1",
+   "target": "v2",
+   "label": "Yeast",
+   "kind": "test",
+   "endpoint": "page:BlogIndexPage:route",
+   "files": [
+    "bakerydemo/base/models.py",
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/blog/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blog/blog_index_page.html",
+    "bakerydemo/templates/includes/card/blog-listing-card.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v1",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v4",
+   "label": "Anpan",
+   "kind": "test",
+   "endpoint": "page:BreadPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/breads/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/breads/bread_page.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v7",
+   "label": "input",
+   "kind": "test",
+   "endpoint": "page:FormPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/form_page.html",
+    "bakerydemo/templates/base/form_page_landing.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v6",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v9",
+   "label": "Reykjavik",
+   "kind": "test",
+   "endpoint": "page:LocationPage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/locations/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-hero.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/locations/location_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v10",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v12",
+   "label": "Hot Cross Bun",
+   "kind": "test",
+   "endpoint": "page:RecipePage",
+   "files": [
+    "bakerydemo/base/templatetags/navigation_tags.py",
+    "bakerydemo/recipes/models.py",
+    "bakerydemo/templates/base.html",
+    "bakerydemo/templates/base/include/footer_text.html",
+    "bakerydemo/templates/base/include/header-blog.html",
+    "bakerydemo/templates/blocks/heading_block.html",
+    "bakerydemo/templates/blocks/paragraph_block.html",
+    "bakerydemo/templates/blocks/recipe_step_block.html",
+    "bakerydemo/templates/includes/chevron-icon.html",
+    "bakerydemo/templates/includes/footer.html",
+    "bakerydemo/templates/includes/header.html",
+    "bakerydemo/templates/includes/messages.html",
+    "bakerydemo/templates/recipes/recipe_page.html",
+    "bakerydemo/templates/tags/breadcrumbs.html",
+    "bakerydemo/templates/tags/top_menu.html"
+   ]
+  },
+  {
+   "source": "v11",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v5",
+   "label": "Breads",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v10",
+   "label": "Locations",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v1",
+   "label": "Blog",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v11",
+   "label": "Recipes",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v8",
+   "label": "Gallery",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v6",
+   "label": "Contact Us",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v13",
+   "label": "About",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v22",
+   "label": "open http://127.0.0.1:5002/admin/snippets/breads/breadtype/",
+   "kind": "test",
+   "endpoint": "unknown",
+   "files": []
+  },
+  {
+   "source": "v17",
+   "target": "v20",
+   "label": "open http://127.0.0.1:5002/admin/forms/",
+   "kind": "test",
+   "endpoint": "unknown",
+   "files": []
+  },
+  {
+   "source": "v17",
+   "target": "v17",
+   "label": "Admin",
+   "kind": "test",
+   "endpoint": "unknown",
+   "files": []
+  },
+  {
+   "source": "v17",
+   "target": "v19",
+   "label": "Log out",
+   "kind": "test",
+   "endpoint": "wagtailadmin_logout",
+   "files": []
+  },
+  {
+   "source": "v17",
+   "target": "v16",
+   "label": "open http://127.0.0.1:5002/admin/pages/",
+   "kind": "test",
+   "endpoint": "unknown",
+   "files": []
+  },
+  {
+   "source": "v18",
+   "target": "v17",
+   "label": "Sign in",
+   "kind": "test",
+   "endpoint": "wagtailadmin_login",
+   "files": [
+    "bakerydemo/base/wagtail_hooks.py"
+   ]
+  },
+  {
+   "source": "v18",
+   "target": "v19",
+   "label": "Sign in",
+   "kind": "test",
+   "endpoint": "wagtailadmin_login",
+   "files": [
+    "bakerydemo/base/wagtail_hooks.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v22",
+   "label": "Save",
+   "kind": "test",
+   "endpoint": "wagtailsnippets_breads_breadtype:edit",
+   "files": [
+    "bakerydemo/breads/models.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v21",
+   "label": "Buckwheat bread",
+   "kind": "test",
+   "endpoint": "wagtailsnippets_breads_breadtype:edit",
+   "files": [
+    "bakerydemo/breads/models.py"
+   ]
+  }
+ ],
+ "paths": {
+  "test_about_page": [
+   "v0",
+   "v13"
+  ],
+  "test_admin_dashboard": [
+   "v18",
+   "v17"
+  ],
+  "test_admin_edit_bread_type": [
+   "v18",
+   "v17",
+   "v22",
+   "v21",
+   "v22"
+  ],
+  "test_admin_form_submissions": [
+   "v18",
+   "v17",
+   "v20"
+  ],
+  "test_admin_logout": [
+   "v18",
+   "v17",
+   "v17",
+   "v19"
+  ],
+  "test_admin_page_explorer": [
+   "v18",
+   "v17",
+   "v16"
+  ],
+  "test_admin_wrong_password": [
+   "v18",
+   "v19"
+  ],
+  "test_blog_post": [
+   "v0",
+   "v1",
+   "v3"
+  ],
+  "test_blog_tag_filter": [
+   "v0",
+   "v1",
+   "v2"
+  ],
+  "test_bread_detail": [
+   "v0",
+   "v5",
+   "v4"
+  ],
+  "test_contact_form_page": [
+   "v0",
+   "v6"
+  ],
+  "test_contact_form_submit": [
+   "v0",
+   "v6",
+   "v7"
+  ],
+  "test_gallery_page": [
+   "v0",
+   "v8"
+  ],
+  "test_home_page": [
+   "v0"
+  ],
+  "test_location_detail": [
+   "v0",
+   "v10",
+   "v9"
+  ],
+  "test_menu_blog": [
+   "v0",
+   "v1"
+  ],
+  "test_menu_breads": [
+   "v0",
+   "v5"
+  ],
+  "test_menu_locations": [
+   "v0",
+   "v10"
+  ],
+  "test_menu_recipes": [
+   "v0",
+   "v11"
+  ],
+  "test_recipe_detail": [
+   "v0",
+   "v11",
+   "v12"
+  ],
+  "test_search_finds_bread": [
+   "v0",
+   "v14"
+  ],
+  "test_search_no_results": [
+   "v0",
+   "v15"
+  ]
+ },
+ "edge_paths": {
+  "test_about_page": [
+   "v0|v13|About"
+  ],
+  "test_admin_dashboard": [
+   "v18|v17|Sign in"
+  ],
+  "test_admin_edit_bread_type": [
+   "v18|v17|Sign in",
+   "v17|v22|open http://127.0.0.1:5002/admin/snippets/breads/breadtype/",
+   "v22|v21|Buckwheat bread",
+   "v21|v22|Save"
+  ],
+  "test_admin_form_submissions": [
+   "v18|v17|Sign in",
+   "v17|v20|open http://127.0.0.1:5002/admin/forms/"
+  ],
+  "test_admin_logout": [
+   "v18|v17|Sign in",
+   "v17|v17|Admin",
+   "v17|v19|Log out"
+  ],
+  "test_admin_page_explorer": [
+   "v18|v17|Sign in",
+   "v17|v16|open http://127.0.0.1:5002/admin/pages/"
+  ],
+  "test_admin_wrong_password": [
+   "v18|v19|Sign in"
+  ],
+  "test_blog_post": [
+   "v0|v1|Blog",
+   "v1|v3|The Great Icelandic Baking Show"
+  ],
+  "test_blog_tag_filter": [
+   "v0|v1|Blog",
+   "v1|v2|Yeast"
+  ],
+  "test_bread_detail": [
+   "v0|v5|Breads",
+   "v5|v4|Anpan"
+  ],
+  "test_contact_form_page": [
+   "v0|v6|Contact Us"
+  ],
+  "test_contact_form_submit": [
+   "v0|v6|Contact Us",
+   "v6|v7|input"
+  ],
+  "test_gallery_page": [
+   "v0|v8|Gallery"
+  ],
+  "test_home_page": [],
+  "test_location_detail": [
+   "v0|v10|Locations",
+   "v10|v9|Reykjavik"
+  ],
+  "test_menu_blog": [
+   "v0|v1|Blog"
+  ],
+  "test_menu_breads": [
+   "v0|v5|Breads"
+  ],
+  "test_menu_locations": [
+   "v0|v10|Locations"
+  ],
+  "test_menu_recipes": [
+   "v0|v11|Recipes"
+  ],
+  "test_recipe_detail": [
+   "v0|v11|Recipes",
+   "v11|v12|Hot Cross Bun"
+  ],
+  "test_search_finds_bread": [
+   "v0|v14|Search"
+  ],
+  "test_search_no_results": [
+   "v0|v15|Search"
+  ]
+ },
+ "types": {
+  "test_about_page": "readonly",
+  "test_admin_dashboard": "readonly",
+  "test_admin_edit_bread_type": "statechanging",
+  "test_admin_form_submissions": "readonly",
+  "test_admin_logout": "sessionending",
+  "test_admin_page_explorer": "readonly",
+  "test_admin_wrong_password": "readonly",
+  "test_blog_post": "readonly",
+  "test_blog_tag_filter": "readonly",
+  "test_bread_detail": "readonly",
+  "test_contact_form_page": "readonly",
+  "test_contact_form_submit": "statechanging",
+  "test_gallery_page": "readonly",
+  "test_home_page": "readonly",
+  "test_location_detail": "readonly",
+  "test_menu_blog": "readonly",
+  "test_menu_breads": "readonly",
+  "test_menu_locations": "readonly",
+  "test_menu_recipes": "readonly",
+  "test_recipe_detail": "readonly",
+  "test_search_finds_bread": "readonly",
+  "test_search_no_results": "readonly"
+ },
+ "startup_only": [
+  "bakerydemo/__init__.py",
+  "bakerydemo/api.py",
+  "bakerydemo/base/__init__.py",
+  "bakerydemo/base/api.py",
+  "bakerydemo/base/blocks.py",
+  "bakerydemo/base/filters.py",
+  "bakerydemo/base/management/__init__.py",
+  "bakerydemo/base/management/commands/__init__.py",
+  "bakerydemo/base/management/commands/create_random_data.py",
+  "bakerydemo/base/management/commands/load_initial_data.py",
+  "bakerydemo/base/management/commands/reset_admin_password.py",
+  "bakerydemo/base/management/commands/reset_demo.py",
+  "bakerydemo/base/migrations/0001_initial.py",
+  "bakerydemo/base/migrations/0002_auto_20170329_0055.py",
+  "bakerydemo/base/migrations/0003_auto_20170823_1127.py",
+  "bakerydemo/base/migrations/0004_auto_20180522_1856.py",
+  "bakerydemo/base/migrations/0005_formfield_clean_name.py",
+  "bakerydemo/base/migrations/0006_char_field_remove_null.py",
+  "bakerydemo/base/migrations/0007_alter_formfield_choices_and_more.py",
+  "bakerydemo/base/migrations/0008_use_json_field_for_body_streamfield.py",
+  "bakerydemo/base/migrations/0009_alter_homepage_promo_text.py",
+  "bakerydemo/base/migrations/0010_rename_people_person.py",
+  "bakerydemo/base/migrations/0011_footertext_expire_at_footertext_expired_and_more.py",
+  "bakerydemo/base/migrations/0012_person_expire_at_person_expired_and_more.py",
+  "bakerydemo/base/migrations/0013_person_lockablemixin.py",
+  "bakerydemo/base/migrations/0014_person_enable_default_workflow.py",
+  "bakerydemo/base/migrations/0015_footertext_translatable.py",
+  "bakerydemo/base/migrations/0016_footertext_bootstrap_translation.py",
+  "bakerydemo/base/migrations/0017_footertext_enforce_not_null.py",
+  "bakerydemo/base/migrations/0018_add_genericsettings_and_sitesettings.py",
+  "bakerydemo/base/migrations/0019_userapprovaltask.py",
+  "bakerydemo/base/migrations/0020_alter_footertext_options.py",
+  "bakerydemo/base/migrations/0021_alter_footertext_locale.py",
+  "bakerydemo/base/migrations/0022_remove_genericsettings_twitter_url_and_more.py",
+  "bakerydemo/base/migrations/0023_alter_person_options.py",
+  "bakerydemo/base/migrations/0024_alter_formpage_body_alter_gallerypage_body_and_more.py",
+  "bakerydemo/base/migrations/0025_homepage_featured_help_text.py",
+  "bakerydemo/base/migrations/0026_alter_formpage_body_alter_gallerypage_body_and_more.py",
+  "bakerydemo/base/migrations/0027_rename_promo_image_homepage_lead_image_and_more.py",
+  "bakerydemo/base/migrations/__init__.py",
+  "bakerydemo/base/tests/__init__.py",
+  "bakerydemo/base/tests/test_home_page.py",
+  "bakerydemo/base/tests/test_seo.py",
+  "bakerydemo/blog/__init__.py",
+  "bakerydemo/blog/migrations/0001_initial.py",
+  "bakerydemo/blog/migrations/0002_remove_blogindexpage_body.py",
+  "bakerydemo/blog/migrations/0003_auto_20170329_0055.py",
+  "bakerydemo/blog/migrations/0004_alter_blogpagetag_tag.py",
+  "bakerydemo/blog/migrations/0005_use_json_field_for_body_streamfield.py",
+  "bakerydemo/blog/migrations/0006_rename_blogpeoplerelationship_person.py",
+  "bakerydemo/blog/migrations/0007_alter_blogpage_body.py",
+  "bakerydemo/blog/migrations/0008_alter_blogpage_body.py",
+  "bakerydemo/blog/migrations/__init__.py",
+  "bakerydemo/breads/__init__.py",
+  "bakerydemo/breads/migrations/0001_initial.py",
+  "bakerydemo/breads/migrations/0002_remove_breadsindexpage_body.py",
+  "bakerydemo/breads/migrations/0003_auto_20170329_0055.py",
+  "bakerydemo/breads/migrations/0004_use_json_field_for_body_streamfield.py",
+  "bakerydemo/breads/migrations/0005_breadtype_latest_revision.py",
+  "bakerydemo/breads/migrations/0006_breadingredient_expire_at_breadingredient_expired_and_more.py",
+  "bakerydemo/breads/migrations/0007_alter_breadingredient_options_and_more.py",
+  "bakerydemo/breads/migrations/0008_alter_breadpage_body.py",
+  "bakerydemo/breads/migrations/0009_alter_breadpage_body.py",
+  "bakerydemo/breads/migrations/0010_alter_breadingredient_options_alter_country_options_and_more.py",
+  "bakerydemo/breads/migrations/__init__.py",
+  "bakerydemo/breads/wagtail_hooks.py",
+  "bakerydemo/locations/__init__.py",
+  "bakerydemo/locations/choices.py",
+  "bakerydemo/locations/migrations/0001_initial.py",
+  "bakerydemo/locations/migrations/0002_remove_locationsindexpage_body.py",
+  "bakerydemo/locations/migrations/0003_auto_20170329_0055.py",
+  "bakerydemo/locations/migrations/0004_auto_20190912_1149.py",
+  "bakerydemo/locations/migrations/0005_use_json_field_for_body_streamfield.py",
+  "bakerydemo/locations/migrations/0006_alter_locationoperatinghours_day.py",
+  "bakerydemo/locations/migrations/0007_alter_locationpage_body.py",
+  "bakerydemo/locations/migrations/0008_alter_locationpage_body.py",
+  "bakerydemo/locations/migrations/0009_locationoperatingday_locationoperatingtimeslot.py",
+  "bakerydemo/locations/migrations/0010_migrate_operating_hours.py",
+  "bakerydemo/locations/migrations/0011_delete_locationoperatinghours.py",
+  "bakerydemo/locations/migrations/__init__.py",
+  "bakerydemo/people/__init__.py",
+  "bakerydemo/people/migrations/0001_initial.py",
+  "bakerydemo/people/migrations/0002_personpage_location.py",
+  "bakerydemo/people/migrations/0003_personpage_social_links.py",
+  "bakerydemo/people/migrations/__init__.py",
+  "bakerydemo/people/models.py",
+  "bakerydemo/recipes/__init__.py",
+  "bakerydemo/recipes/blocks.py",
+  "bakerydemo/recipes/migrations/0001_initial.py",
+  "bakerydemo/recipes/migrations/0002_alter_recipepage_body.py",
+  "bakerydemo/recipes/migrations/0003_alter_recipepage_backstory_alter_recipepage_body.py",
+  "bakerydemo/recipes/migrations/0004_alter_recipepage_backstory_alter_recipepage_body.py",
+  "bakerydemo/recipes/migrations/__init__.py",
+  "bakerydemo/search/__init__.py",
+  "bakerydemo/settings/__init__.py",
+  "bakerydemo/settings/base.py",
+  "bakerydemo/settings/dev.py",
+  "bakerydemo/settings/production.py",
+  "bakerydemo/settings/test.py",
+  "bakerydemo/urls.py",
+  "bakerydemo/wsgi.py"
+ ]
+}

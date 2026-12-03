@@ -1,0 +1,94 @@
+{
+ "test": "test_login_success_shows_greeting",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [
+    "password:password",
+    "remember_me:checkbox",
+    "submit:submit",
+    "username:text"
+   ],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Login",
+     "/auth/login"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "form",
+    "h1",
+    "input",
+    "label",
+    "p"
+   ],
+   "title": "Sign In",
+   "url": "http://127.0.0.1:5001/auth/login",
+   "action": "open",
+   "label": "http://127.0.0.1:5001/auth/login",
+   "target": "http://127.0.0.1:5001/auth/login"
+  },
+  {
+   "inputs": [
+    "post:textarea",
+    "submit:submit"
+   ],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Messages\n                \n                \n                    0",
+     "/messages"
+    ],
+    [
+     "Profile",
+     "/user/susan"
+    ],
+    [
+     "Logout",
+     "/auth/logout"
+    ]
+   ],
+   "tags": [
+    "a",
+    "br",
+    "div",
+    "form",
+    "h1",
+    "img",
+    "input",
+    "label",
+    "li",
+    "nav",
+    "span",
+    "table",
+    "tbody",
+    "td",
+    "textarea",
+    "tr",
+    "ul"
+   ],
+   "title": "Hi, susan!",
+   "url": "http://127.0.0.1:5001/index",
+   "action": "click",
+   "label": "Sign In",
+   "target": "http://127.0.0.1:5001/auth/login"
+  }
+ ]
+}

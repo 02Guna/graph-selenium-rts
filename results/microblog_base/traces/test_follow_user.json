@@ -1,0 +1,236 @@
+{
+ "test": "test_follow_user",
+ "type": "statechanging",
+ "steps": [
+  {
+   "inputs": [
+    "password:password",
+    "remember_me:checkbox",
+    "submit:submit",
+    "username:text"
+   ],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Login",
+     "/auth/login"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "form",
+    "h1",
+    "input",
+    "label",
+    "p"
+   ],
+   "title": "Sign In",
+   "url": "http://127.0.0.1:5001/auth/login",
+   "action": "open",
+   "label": "http://127.0.0.1:5001/auth/login",
+   "target": "http://127.0.0.1:5001/auth/login"
+  },
+  {
+   "inputs": [
+    "post:textarea",
+    "submit:submit"
+   ],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Messages\n                \n                \n                    1",
+     "/messages"
+    ],
+    [
+     "Profile",
+     "/user/john"
+    ],
+    [
+     "Logout",
+     "/auth/logout"
+    ]
+   ],
+   "tags": [
+    "a",
+    "br",
+    "div",
+    "form",
+    "h1",
+    "img",
+    "input",
+    "label",
+    "li",
+    "nav",
+    "span",
+    "table",
+    "tbody",
+    "td",
+    "textarea",
+    "tr",
+    "ul"
+   ],
+   "title": "Hi, john!",
+   "url": "http://127.0.0.1:5001/index",
+   "action": "click",
+   "label": "Sign In",
+   "target": "http://127.0.0.1:5001/auth/login"
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Messages\n                \n                \n                    1",
+     "/messages"
+    ],
+    [
+     "Profile",
+     "/user/john"
+    ],
+    [
+     "Logout",
+     "/auth/logout"
+    ]
+   ],
+   "tags": [
+    "a",
+    "br",
+    "h1",
+    "img",
+    "li",
+    "nav",
+    "span",
+    "table",
+    "tbody",
+    "td",
+    "tr",
+    "ul"
+   ],
+   "title": "Hi, john!",
+   "url": "http://127.0.0.1:5001/explore",
+   "action": "click",
+   "label": "Explore",
+   "target": "http://127.0.0.1:5001/explore"
+  },
+  {
+   "inputs": [
+    "submit:submit"
+   ],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Messages\n                \n                \n                    1",
+     "/messages"
+    ],
+    [
+     "Profile",
+     "/user/john"
+    ],
+    [
+     "Logout",
+     "/auth/logout"
+    ]
+   ],
+   "tags": [
+    "a",
+    "br",
+    "form",
+    "h1",
+    "img",
+    "input",
+    "li",
+    "nav",
+    "p",
+    "span",
+    "table",
+    "tbody",
+    "td",
+    "tr",
+    "ul"
+   ],
+   "title": "User: susan",
+   "url": "http://127.0.0.1:5001/user/susan",
+   "action": "click",
+   "label": "susan",
+   "target": "http://127.0.0.1:5001/user/susan"
+  },
+  {
+   "inputs": [
+    "submit:submit"
+   ],
+   "nav": [
+    [
+     "Home",
+     "/index"
+    ],
+    [
+     "Explore",
+     "/explore"
+    ],
+    [
+     "Messages\n                \n                \n                    1",
+     "/messages"
+    ],
+    [
+     "Profile",
+     "/user/john"
+    ],
+    [
+     "Logout",
+     "/auth/logout"
+    ]
+   ],
+   "tags": [
+    "a",
+    "br",
+    "form",
+    "h1",
+    "img",
+    "input",
+    "li",
+    "nav",
+    "p",
+    "span",
+    "table",
+    "tbody",
+    "td",
+    "tr",
+    "ul"
+   ],
+   "title": "User: susan",
+   "url": "http://127.0.0.1:5001/user/susan",
+   "action": "click",
+   "label": "Follow",
+   "target": "http://127.0.0.1:5001/follow/susan"
+  }
+ ]
+}

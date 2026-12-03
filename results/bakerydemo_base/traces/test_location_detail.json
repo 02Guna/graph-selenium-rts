@@ -1,0 +1,171 @@
+{
+ "test": "test_location_detail",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "b",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "h3",
+    "img",
+    "li",
+    "p",
+    "path",
+    "picture",
+    "source",
+    "span",
+    "svg",
+    "table",
+    "tbody",
+    "td",
+    "th",
+    "tr",
+    "ul"
+   ],
+   "title": "Welcome to the Wagtail Bakery!",
+   "url": "http://127.0.0.1:5002/",
+   "action": "open",
+   "label": "http://127.0.0.1:5002/",
+   "target": "http://127.0.0.1:5002/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "img",
+    "p",
+    "picture",
+    "source"
+   ],
+   "title": "Locations",
+   "url": "http://127.0.0.1:5002/locations/",
+   "action": "click",
+   "label": "Locations",
+   "target": "http://127.0.0.1:5002/locations/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "address",
+    "br",
+    "div",
+    "h1",
+    "h2",
+    "img",
+    "location-status",
+    "p",
+    "picture",
+    "source",
+    "span",
+    "time"
+   ],
+   "title": "Reykjavik",
+   "url": "http://127.0.0.1:5002/locations/reykjavik/",
+   "action": "click",
+   "label": "Reykjavik",
+   "target": "http://127.0.0.1:5002/locations/reykjavik/",
+   "user": null
+  }
+ ]
+}

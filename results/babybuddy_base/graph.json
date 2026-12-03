@@ -1,0 +1,4936 @@
+{
+ "nodes": [
+  {
+   "id": "v0",
+   "key": "babybuddy:login#52e803",
+   "endpoint": "babybuddy:login",
+   "title": "Baby Buddy",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/registration/base.html",
+    "babybuddy/templates/registration/login.html",
+    "babybuddy/templatetags/__init__.py",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/templatetags/__init__.py",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "dashboard/templatetags/__init__.py",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "id": "v1",
+   "key": "babybuddy:user-settings#beee4b",
+   "endpoint": "babybuddy:user-settings",
+   "title": "User Settings",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/user_settings_form.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "id": "v2",
+   "key": "core:child#14792d",
+   "endpoint": "core:child",
+   "title": "Baby Test | Baby Buddy",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_detail.html",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/timeline/_timeline.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/timers.py",
+    "core/timeline.py",
+    "core/utils.py",
+    "core/views.py",
+    "dashboard/templates/dashboard/child_button_group.html"
+   ]
+  },
+  {
+   "id": "v3",
+   "key": "core:child-list#2f9199",
+   "endpoint": "core:child-list",
+   "title": "Children\n        \n            \n                 Add Child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/child_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "id": "v4",
+   "key": "core:child-update#461bf6",
+   "endpoint": "core:child-update",
+   "title": "Baby Test",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/models.py",
+    "core/templates/core/child_form.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py",
+    "core/views.py"
+   ]
+  },
+  {
+   "id": "v5",
+   "key": "core:diaperchange-add#2894cb",
+   "endpoint": "core:diaperchange-add",
+   "title": "Add a Diaper Change",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/diaperchange_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/choices.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v6",
+   "key": "core:diaperchange-list#006031",
+   "endpoint": "core:diaperchange-list",
+   "title": "Diaper Changes\n        \n            \n                 Add Diaper Change",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/diaperchange_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "id": "v7",
+   "key": "core:feeding-add#98499e",
+   "endpoint": "core:feeding-add",
+   "title": "Add a Feeding",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/feeding_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v8",
+   "key": "core:feeding-list#728e83",
+   "endpoint": "core:feeding-list",
+   "title": "Feedings\n        \n            \n                 Add Feeding\n            \n            \n                 Add Bottle Feeding",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/feeding_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py"
+   ]
+  },
+  {
+   "id": "v9",
+   "key": "core:note-add#89a970",
+   "endpoint": "core:note-add",
+   "title": "Add a Note",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/note_form.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v10",
+   "key": "core:note-list#7a2d87",
+   "endpoint": "core:note-list",
+   "title": "Notes\n        \n            \n                 Add Note",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/note_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "id": "v11",
+   "key": "core:sleep-add#76c7d3",
+   "endpoint": "core:sleep-add",
+   "title": "Add a Sleep Entry",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/sleep_form.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v12",
+   "key": "core:sleep-list#7a2d87",
+   "endpoint": "core:sleep-list",
+   "title": "Sleep\n        \n            \n                 Add Sleep",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/sleep_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py"
+   ]
+  },
+  {
+   "id": "v13",
+   "key": "core:timer-add#5db076",
+   "endpoint": "core:timer-add",
+   "title": "Start Timer",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_form.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v14",
+   "key": "core:timer-detail#e6435a",
+   "endpoint": "core:timer-detail",
+   "title": "0h\n                0m\n                0s",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_detail.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/duration.py",
+    "core/templatetags/timers.py",
+    "core/utils.py"
+   ]
+  },
+  {
+   "id": "v15",
+   "key": "core:timer-list#3df680",
+   "endpoint": "core:timer-list",
+   "title": "Timers\n        \n            \n                 Start Timer",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "id": "v16",
+   "key": "core:tummytime-add#85089a",
+   "endpoint": "core:tummytime-add",
+   "title": "Add a Tummy Time Entry",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/tummytime_form.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v17",
+   "key": "core:tummytime-list#7120dd",
+   "endpoint": "core:tummytime-list",
+   "title": "Tummy Time\n        \n            \n                 Add Tummy Time",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/tummytime_list.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py"
+   ]
+  },
+  {
+   "id": "v18",
+   "key": "core:weight-add#3691ac",
+   "endpoint": "core:weight-add",
+   "title": "Add a Weight Entry",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/weight_form.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "id": "v19",
+   "key": "core:weight-list#7120dd",
+   "endpoint": "core:weight-list",
+   "title": "Weight\n        \n            \n                 Add Weight",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/weight_list.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "id": "v20",
+   "key": "dashboard:dashboard-child#e97f5a",
+   "endpoint": "dashboard:dashboard-child",
+   "title": "Dashboard - Baby Test | Baby Buddy",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "id": "v21",
+   "key": "dashboard:dashboard-child#cfe84e",
+   "endpoint": "dashboard:dashboard-child",
+   "title": "Dashboard - Baby Test | Baby Buddy",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "id": "v22",
+   "key": "dashboard:dashboard-child#094ba0",
+   "endpoint": "dashboard:dashboard-child",
+   "title": "Dashboard - Baby Test | Baby Buddy",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "id": "v23",
+   "key": "reports:report-list#76f83c",
+   "endpoint": "reports:report-list",
+   "title": "Reports",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/timers.py",
+    "reports/templates/reports/base.html",
+    "reports/templates/reports/report_list.html"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "v0",
+   "target": "v20",
+   "label": "Login",
+   "kind": "test",
+   "endpoint": "babybuddy:login",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/registration/base.html",
+    "babybuddy/templates/registration/login.html",
+    "babybuddy/templatetags/__init__.py",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/templatetags/__init__.py",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "dashboard/templatetags/__init__.py",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v21",
+   "label": "Login",
+   "kind": "test",
+   "endpoint": "babybuddy:login",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/registration/base.html",
+    "babybuddy/templates/registration/login.html",
+    "babybuddy/templatetags/__init__.py",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/templatetags/__init__.py",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "dashboard/templatetags/__init__.py",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v0",
+   "label": "open http://127.0.0.1:5003/feedings/",
+   "kind": "test",
+   "endpoint": "unknown",
+   "files": []
+  },
+  {
+   "source": "v0",
+   "target": "v0",
+   "label": "Login",
+   "kind": "test",
+   "endpoint": "babybuddy:login",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/registration/base.html",
+    "babybuddy/templates/registration/login.html",
+    "babybuddy/templatetags/__init__.py",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/templatetags/__init__.py",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "dashboard/templatetags/__init__.py",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v22",
+   "label": "Login",
+   "kind": "test",
+   "endpoint": "babybuddy:login",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/registration/base.html",
+    "babybuddy/templates/registration/login.html",
+    "babybuddy/templatetags/__init__.py",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/templatetags/__init__.py",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "dashboard/templatetags/__init__.py",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v1",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v14",
+   "label": "Nap timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v23",
+   "label": "/children/baby-test/reports",
+   "kind": "test",
+   "endpoint": "reports:report-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/timers.py",
+    "reports/templates/reports/base.html",
+    "reports/templates/reports/report_list.html"
+   ]
+  },
+  {
+   "source": "v2",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v2",
+   "label": "Baby",
+   "kind": "test",
+   "endpoint": "core:child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_detail.html",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/timeline/_timeline.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/timers.py",
+    "core/timeline.py",
+    "core/utils.py",
+    "core/views.py",
+    "dashboard/templates/dashboard/child_button_group.html"
+   ]
+  },
+  {
+   "source": "v3",
+   "target": "v4",
+   "label": "/children/baby-test/edit/",
+   "kind": "test",
+   "endpoint": "core:child-update",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/models.py",
+    "core/templates/core/child_form.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py",
+    "core/views.py"
+   ]
+  },
+  {
+   "source": "v3",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v3",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:child-update",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/models.py",
+    "core/templates/core/child_form.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py",
+    "core/views.py"
+   ]
+  },
+  {
+   "source": "v4",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v6",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:diaperchange-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/diaperchange_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/choices.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v8",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:feeding-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/feeding_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v7",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v7",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:feeding-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/feeding_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v7",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v10",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:note-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/note_form.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v9",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v10",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v12",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:sleep-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/sleep_form.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v11",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v11",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v12",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v14",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:timer-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_form.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v13",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v13",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v14",
+   "label": "Nap timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v14",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v14",
+   "label": "Nap timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v15",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v17",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:tummytime-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/tummytime_form.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v16",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v16",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v17",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v19",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "core:weight-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/weight_form.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v18",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v18",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v19",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v20",
+   "label": "Activities",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v20",
+   "label": "Children",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v20",
+   "label": "Timers",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v20",
+   "label": "Measurements",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v5",
+   "label": "Change",
+   "kind": "test",
+   "endpoint": "core:diaperchange-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/diaperchange_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/choices.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "test",
+   "endpoint": "core:feeding-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/feeding_form.html",
+    "core/templates/core/pill_radio.html",
+    "core/templates/core/pill_radio_option.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "test",
+   "endpoint": "core:sleep-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/sleep_form.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "test",
+   "endpoint": "core:diaperchange-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/diaperchange_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v3",
+   "label": "Children",
+   "kind": "test",
+   "endpoint": "core:child-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/child_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "test",
+   "endpoint": "core:feeding-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/feeding_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "test",
+   "endpoint": "core:sleep-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/sleep_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/bootstrap.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "test",
+   "endpoint": "core:timer-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_form.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v2",
+   "label": "Timeline",
+   "kind": "test",
+   "endpoint": "core:timeline",
+   "files": [
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "core/views.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "test",
+   "endpoint": "core:weight-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/weight_list.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v20",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v20",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v21",
+   "label": "Children",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v21",
+   "label": "Activities",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v21",
+   "label": "Measurements",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v9",
+   "label": "Note",
+   "kind": "test",
+   "endpoint": "core:note-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/note_form.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "test",
+   "endpoint": "core:tummytime-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/tummytime_form.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/default.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "test",
+   "endpoint": "core:weight-add",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/widgets.py",
+    "core/forms.py",
+    "core/models.py",
+    "core/templates/core/child_radio.html",
+    "core/templates/core/child_radio_option.html",
+    "core/templates/core/child_thumbnail.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templates/core/weight_form.html",
+    "core/templates/core/widget_tag_editor.html",
+    "core/templates/forms/layouts/advanced.html",
+    "core/templates/forms/layouts/required.html",
+    "core/templatetags/timers.py",
+    "core/views.py",
+    "core/widgets.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "test",
+   "endpoint": "core:note-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/note_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/render_tag_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v21",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v21",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v22",
+   "label": "admin",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v22",
+   "label": "Children",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v22",
+   "label": "Timers",
+   "kind": "test",
+   "endpoint": "dashboard:dashboard-child",
+   "files": [
+    "<unknown source>",
+    "babybuddy/formats/__init__.py",
+    "babybuddy/formats/en/__init__.py",
+    "babybuddy/formats/en/formats.py",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "core/models.py",
+    "core/templates/core/child_quick_switch.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/breadcrumb.py",
+    "core/templatetags/datetime.py",
+    "core/templatetags/duration.py",
+    "core/templatetags/misc.py",
+    "core/templatetags/timers.py",
+    "core/utils.py",
+    "dashboard/templates/cards/base.html",
+    "dashboard/templates/cards/breastfeeding.html",
+    "dashboard/templates/cards/diaperchange_last.html",
+    "dashboard/templates/cards/diaperchange_types.html",
+    "dashboard/templates/cards/feeding_last.html",
+    "dashboard/templates/cards/feeding_last_method.html",
+    "dashboard/templates/cards/feeding_recent.html",
+    "dashboard/templates/cards/medication_last.html",
+    "dashboard/templates/cards/notes_recent.html",
+    "dashboard/templates/cards/pumping_last.html",
+    "dashboard/templates/cards/pumping_recent.html",
+    "dashboard/templates/cards/sleep_last.html",
+    "dashboard/templates/cards/sleep_naps_day.html",
+    "dashboard/templates/cards/sleep_recent.html",
+    "dashboard/templates/cards/statistics.html",
+    "dashboard/templates/cards/timer_list.html",
+    "dashboard/templates/cards/tummytime_day.html",
+    "dashboard/templates/dashboard/child.html",
+    "dashboard/templatetags/cards.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v0",
+   "label": "Logout",
+   "kind": "test",
+   "endpoint": "babybuddy:logout",
+   "files": [
+    "babybuddy/middleware.py",
+    "babybuddy/models.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v3",
+   "label": "Children",
+   "kind": "test",
+   "endpoint": "core:child-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/child_list.html",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "test",
+   "endpoint": "core:timer-list",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/filter.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/paginator.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_list.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/datetime.py",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "test",
+   "endpoint": "babybuddy:user-settings",
+   "files": [
+    "<unknown source>",
+    "babybuddy/middleware.py",
+    "babybuddy/models.py",
+    "babybuddy/templates/babybuddy/base.html",
+    "babybuddy/templates/babybuddy/form_field.html",
+    "babybuddy/templates/babybuddy/form_field_no_label.html",
+    "babybuddy/templates/babybuddy/messages.html",
+    "babybuddy/templates/babybuddy/nav-dropdown.html",
+    "babybuddy/templates/babybuddy/page.html",
+    "babybuddy/templates/babybuddy/user_settings_form.html",
+    "babybuddy/templatetags/babybuddy.py",
+    "babybuddy/views.py",
+    "core/models.py",
+    "core/templates/core/quick_timer_nav.html",
+    "core/templates/core/timer_nav.html",
+    "core/templatetags/timers.py"
+   ]
+  },
+  {
+   "source": "v22",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v22",
+   "target": "v14",
+   "label": "Nap timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v3",
+   "label": "Children",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v10",
+   "label": "Notes",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v9",
+   "label": "Note",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v19",
+   "label": "Weight",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v18",
+   "label": "Weight entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v6",
+   "label": "Changes",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v5",
+   "label": "Change",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v8",
+   "label": "Feedings",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v7",
+   "label": "Feeding",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v12",
+   "label": "Sleep",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v11",
+   "label": "Sleep entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v17",
+   "label": "Tummy Time",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v16",
+   "label": "Tummy Time entry",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v13",
+   "label": "Start Timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v15",
+   "label": "View Timers",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v14",
+   "label": "Nap timer",
+   "kind": "menu"
+  },
+  {
+   "source": "v23",
+   "target": "v1",
+   "label": "Settings",
+   "kind": "menu"
+  }
+ ],
+ "paths": {
+  "test_add_diaper_change": [
+   "v0",
+   "v20",
+   "v20",
+   "v5",
+   "v6"
+  ],
+  "test_add_feeding": [
+   "v0",
+   "v20",
+   "v20",
+   "v7",
+   "v8"
+  ],
+  "test_add_feeding_invalid_times": [
+   "v0",
+   "v20",
+   "v20",
+   "v7",
+   "v7"
+  ],
+  "test_add_note": [
+   "v0",
+   "v21",
+   "v21",
+   "v9",
+   "v10"
+  ],
+  "test_add_sleep": [
+   "v0",
+   "v20",
+   "v20",
+   "v11",
+   "v12"
+  ],
+  "test_add_tummy_time": [
+   "v0",
+   "v21",
+   "v21",
+   "v16",
+   "v17"
+  ],
+  "test_add_weight": [
+   "v0",
+   "v21",
+   "v21",
+   "v18",
+   "v19"
+  ],
+  "test_changes_list": [
+   "v0",
+   "v20",
+   "v20",
+   "v6"
+  ],
+  "test_child_detail": [
+   "v0",
+   "v20",
+   "v20",
+   "v3",
+   "v2"
+  ],
+  "test_children_list": [
+   "v0",
+   "v20",
+   "v20",
+   "v3"
+  ],
+  "test_dashboard": [
+   "v0",
+   "v20"
+  ],
+  "test_edit_child": [
+   "v0",
+   "v20",
+   "v20",
+   "v3",
+   "v4",
+   "v3"
+  ],
+  "test_feedings_list": [
+   "v0",
+   "v20",
+   "v20",
+   "v8"
+  ],
+  "test_login_page": [
+   "v0"
+  ],
+  "test_login_required_redirect": [
+   "v0",
+   "v0"
+  ],
+  "test_login_wrong_password": [
+   "v0",
+   "v0"
+  ],
+  "test_logout": [
+   "v0",
+   "v22",
+   "v22",
+   "v0"
+  ],
+  "test_notes_list": [
+   "v0",
+   "v21",
+   "v21",
+   "v10"
+  ],
+  "test_reports_page": [
+   "v0",
+   "v22",
+   "v22",
+   "v3",
+   "v2",
+   "v23"
+  ],
+  "test_sleep_list": [
+   "v0",
+   "v20",
+   "v20",
+   "v12"
+  ],
+  "test_start_timer": [
+   "v0",
+   "v20",
+   "v20",
+   "v13",
+   "v14"
+  ],
+  "test_timeline": [
+   "v0",
+   "v20",
+   "v2"
+  ],
+  "test_timers_list": [
+   "v0",
+   "v22",
+   "v22",
+   "v15"
+  ],
+  "test_user_settings": [
+   "v0",
+   "v22",
+   "v22",
+   "v1"
+  ],
+  "test_weight_list": [
+   "v0",
+   "v20",
+   "v20",
+   "v19"
+  ]
+ },
+ "edge_paths": {
+  "test_add_diaper_change": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v5|Change",
+   "v5|v6|Submit"
+  ],
+  "test_add_feeding": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v7|Feeding",
+   "v7|v8|Submit"
+  ],
+  "test_add_feeding_invalid_times": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v7|Feeding",
+   "v7|v7|Submit"
+  ],
+  "test_add_note": [
+   "v0|v21|Login",
+   "v21|v21|Children",
+   "v21|v9|Note",
+   "v9|v10|Submit"
+  ],
+  "test_add_sleep": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v11|Sleep entry",
+   "v11|v12|Submit"
+  ],
+  "test_add_tummy_time": [
+   "v0|v21|Login",
+   "v21|v21|Activities",
+   "v21|v16|Tummy Time entry",
+   "v16|v17|Submit"
+  ],
+  "test_add_weight": [
+   "v0|v21|Login",
+   "v21|v21|Measurements",
+   "v21|v18|Weight entry",
+   "v18|v19|Submit"
+  ],
+  "test_changes_list": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v6|Changes"
+  ],
+  "test_child_detail": [
+   "v0|v20|Login",
+   "v20|v20|Children",
+   "v20|v3|Children",
+   "v3|v2|Baby"
+  ],
+  "test_children_list": [
+   "v0|v20|Login",
+   "v20|v20|Children",
+   "v20|v3|Children"
+  ],
+  "test_dashboard": [
+   "v0|v20|Login"
+  ],
+  "test_edit_child": [
+   "v0|v20|Login",
+   "v20|v20|Children",
+   "v20|v3|Children",
+   "v3|v4|/children/baby-test/edit/",
+   "v4|v3|Submit"
+  ],
+  "test_feedings_list": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v8|Feedings"
+  ],
+  "test_login_page": [],
+  "test_login_required_redirect": [
+   "v0|v0|open http://127.0.0.1:5003/feedings/"
+  ],
+  "test_login_wrong_password": [
+   "v0|v0|Login"
+  ],
+  "test_logout": [
+   "v0|v22|Login",
+   "v22|v22|admin",
+   "v22|v0|Logout"
+  ],
+  "test_notes_list": [
+   "v0|v21|Login",
+   "v21|v21|Children",
+   "v21|v10|Notes"
+  ],
+  "test_reports_page": [
+   "v0|v22|Login",
+   "v22|v22|Children",
+   "v22|v3|Children",
+   "v3|v2|Baby",
+   "v2|v23|/children/baby-test/reports"
+  ],
+  "test_sleep_list": [
+   "v0|v20|Login",
+   "v20|v20|Activities",
+   "v20|v12|Sleep"
+  ],
+  "test_start_timer": [
+   "v0|v20|Login",
+   "v20|v20|Timers",
+   "v20|v13|Start Timer",
+   "v13|v14|Submit"
+  ],
+  "test_timeline": [
+   "v0|v20|Login",
+   "v20|v2|Timeline"
+  ],
+  "test_timers_list": [
+   "v0|v22|Login",
+   "v22|v22|Timers",
+   "v22|v15|View Timers"
+  ],
+  "test_user_settings": [
+   "v0|v22|Login",
+   "v22|v22|admin",
+   "v22|v1|Settings"
+  ],
+  "test_weight_list": [
+   "v0|v20|Login",
+   "v20|v20|Measurements",
+   "v20|v19|Weight"
+  ]
+ },
+ "types": {
+  "test_add_diaper_change": "statechanging",
+  "test_add_feeding": "statechanging",
+  "test_add_feeding_invalid_times": "readonly",
+  "test_add_note": "statechanging",
+  "test_add_sleep": "statechanging",
+  "test_add_tummy_time": "statechanging",
+  "test_add_weight": "statechanging",
+  "test_changes_list": "readonly",
+  "test_child_detail": "readonly",
+  "test_children_list": "readonly",
+  "test_dashboard": "readonly",
+  "test_edit_child": "statechanging",
+  "test_feedings_list": "readonly",
+  "test_login_page": "readonly",
+  "test_login_required_redirect": "readonly",
+  "test_login_wrong_password": "readonly",
+  "test_logout": "sessionending",
+  "test_notes_list": "readonly",
+  "test_reports_page": "readonly",
+  "test_sleep_list": "readonly",
+  "test_start_timer": "statechanging",
+  "test_timeline": "readonly",
+  "test_timers_list": "readonly",
+  "test_user_settings": "readonly",
+  "test_weight_list": "readonly"
+ },
+ "startup_only": [
+  "api/__init__.py",
+  "api/authentication.py",
+  "api/filter_backends.py",
+  "api/filters.py",
+  "api/metadata.py",
+  "api/migrations/__init__.py",
+  "api/permissions.py",
+  "api/serializers.py",
+  "api/tests.py",
+  "api/urls.py",
+  "api/views.py",
+  "babybuddy/__init__.py",
+  "babybuddy/admin.py",
+  "babybuddy/apps.py",
+  "babybuddy/formats_24/__init__.py",
+  "babybuddy/formats_24/en/__init__.py",
+  "babybuddy/formats_24/en/formats.py",
+  "babybuddy/formats_24/en_GB/__init__.py",
+  "babybuddy/formats_24/en_GB/formats.py",
+  "babybuddy/forms.py",
+  "babybuddy/management/__init__.py",
+  "babybuddy/management/commands/__init__.py",
+  "babybuddy/management/commands/createuser.py",
+  "babybuddy/management/commands/fake.py",
+  "babybuddy/management/commands/migrate.py",
+  "babybuddy/management/commands/reset.py",
+  "babybuddy/migrations/0001_initial.py",
+  "babybuddy/migrations/0002_add_settings.py",
+  "babybuddy/migrations/0003_add_refresh_help_text.py",
+  "babybuddy/migrations/0004_settings_language.py",
+  "babybuddy/migrations/0005_auto_20190502_1701.py",
+  "babybuddy/migrations/0006_auto_20190502_1744.py",
+  "babybuddy/migrations/0007_auto_20190607_1422.py",
+  "babybuddy/migrations/0008_auto_20200120_0622.py",
+  "babybuddy/migrations/0009_settings_timezone.py",
+  "babybuddy/migrations/0010_auto_20200609_0649.py",
+  "babybuddy/migrations/0011_auto_20200813_0238.py",
+  "babybuddy/migrations/0012_auto_20201024_1847.py",
+  "babybuddy/migrations/0013_auto_20210411_1241.py",
+  "babybuddy/migrations/0014_settings_hide_empty.py",
+  "babybuddy/migrations/0015_alter_settings_timezone.py",
+  "babybuddy/migrations/0016_alter_settings_timezone.py",
+  "babybuddy/migrations/0017_settings_hide_age.py",
+  "babybuddy/migrations/0018_auto_20211017_2136.py",
+  "babybuddy/migrations/0019_alter_settings_timezone.py",
+  "babybuddy/migrations/0020_update_language_en_to_en_us.py",
+  "babybuddy/migrations/0021_alter_settings_language.py",
+  "babybuddy/migrations/0022_alter_settings_language.py",
+  "babybuddy/migrations/0023_alter_settings_timezone.py",
+  "babybuddy/migrations/0025_auto_20221023_0821.py",
+  "babybuddy/migrations/0026_alter_settings_timezone.py",
+  "babybuddy/migrations/0027_remove_standard_group.py",
+  "babybuddy/migrations/0028_alter_settings_language_alter_settings_timezone.py",
+  "babybuddy/migrations/0029_create_cache_table.py",
+  "babybuddy/migrations/0030_alter_settings_language_alter_settings_timezone.py",
+  "babybuddy/migrations/0031_alter_settings_timezone.py",
+  "babybuddy/migrations/0032_settings_pagination_count.py",
+  "babybuddy/migrations/0033_alter_settings_dashboard_refresh_rate_and_more.py",
+  "babybuddy/migrations/0034_alter_settings_language.py",
+  "babybuddy/migrations/0035_alter_settings_language.py",
+  "babybuddy/migrations/0036_settings_access_expires.py",
+  "babybuddy/migrations/__init__.py",
+  "babybuddy/mixins.py",
+  "babybuddy/settings/__init__.py",
+  "babybuddy/settings/base.py",
+  "babybuddy/settings/ci.py",
+  "babybuddy/settings/clever-cloud.py",
+  "babybuddy/settings/development.py",
+  "babybuddy/settings/test.py",
+  "babybuddy/site_settings.py",
+  "babybuddy/tests/__init__.py",
+  "babybuddy/tests/formats/__init__.py",
+  "babybuddy/tests/formats/tests_en.py",
+  "babybuddy/tests/formats/tests_en_24h.py",
+  "babybuddy/tests/tests_access_expiry.py",
+  "babybuddy/tests/tests_caregiver.py",
+  "babybuddy/tests/tests_commands.py",
+  "babybuddy/tests/tests_forms.py",
+  "babybuddy/tests/tests_home_assistant.py",
+  "babybuddy/tests/tests_models.py",
+  "babybuddy/tests/tests_reverse_proxy_auth.py",
+  "babybuddy/tests/tests_site_settings.py",
+  "babybuddy/tests/tests_templatetags.py",
+  "babybuddy/tests/tests_views.py",
+  "babybuddy/urls.py",
+  "babybuddy/wsgi.py",
+  "core/__init__.py",
+  "core/admin.py",
+  "core/apps.py",
+  "core/fields.py",
+  "core/filters.py",
+  "core/migrations/0001_initial.py",
+  "core/migrations/0002_auto_20171028_1257.py",
+  "core/migrations/0003_weight.py",
+  "core/migrations/0004_child_picture.py",
+  "core/migrations/0005_auto_20190416_2048.py",
+  "core/migrations/0006_auto_20190502_1701.py",
+  "core/migrations/0007_temperature.py",
+  "core/migrations/0008_auto_20190607_1422.py",
+  "core/migrations/0009_diaperchange_amount.py",
+  "core/migrations/0010_timer_child.py",
+  "core/migrations/0011_auto_20200214_1939.py",
+  "core/migrations/0012_auto_20200813_0238.py",
+  "core/migrations/0013_auto_20210415_0528.py",
+  "core/migrations/0014_alter_child_slug.py",
+  "core/migrations/0015_add_nap_field_for_sleep.py",
+  "core/migrations/0016_alter_sleep_napping.py",
+  "core/migrations/0017_alter_child_last_name.py",
+  "core/migrations/0018_bmi_headcircumference_height.py",
+  "core/migrations/0019_tag_tagged_note_tags.py",
+  "core/migrations/0020_bmi_tags_diaperchange_tags_feeding_tags_and_more.py",
+  "core/migrations/0021_pumping.py",
+  "core/migrations/0022_alter_default_date_and_time.py",
+  "core/migrations/0023_alter_tag_options_alter_bmi_tags_and_more.py",
+  "core/migrations/0024_alter_tag_slug.py",
+  "core/migrations/0025_pumping_tags.py",
+  "core/migrations/0026_alter_feeding_end_alter_feeding_start_and_more.py",
+  "core/migrations/0027_alter_timer_options_remove_timer_duration_and_more.py",
+  "core/migrations/0028_alter_sleep_options_remove_sleep_napping_sleep_nap.py",
+  "core/migrations/0029_alter_pumping_options_remove_pumping_time_and_more.py",
+  "core/migrations/0030_weightpercentile_weightpercentile_unique_age_sex.py",
+  "core/migrations/0031_note_image.py",
+  "core/migrations/0032_child_birth_time.py",
+  "core/migrations/0033_heightpercentile_and_more.py",
+  "core/migrations/0034_alter_tag_options.py",
+  "core/migrations/0035_recalculate_durations.py",
+  "core/migrations/0036_medication.py",
+  "core/migrations/0037_alter_diaperchange_color.py",
+  "core/migrations/0038_tummytime_notes.py",
+  "core/migrations/0039_child_due_date.py",
+  "core/migrations/0040_appdata.py",
+  "core/migrations/__init__.py",
+  "core/tests/__init__.py",
+  "core/tests/test_timeline.py",
+  "core/tests/tests_apps.py",
+  "core/tests/tests_entry_permissions.py",
+  "core/tests/tests_forms.py",
+  "core/tests/tests_import_export.py",
+  "core/tests/tests_models.py",
+  "core/tests/tests_permissions.py",
+  "core/tests/tests_templatetags.py",
+  "core/tests/tests_utils.py",
+  "core/tests/tests_views.py",
+  "core/urls.py",
+  "dashboard/__init__.py",
+  "dashboard/migrations/__init__.py",
+  "dashboard/tests/__init__.py",
+  "dashboard/tests/tests_templatetags.py",
+  "dashboard/tests/tests_views.py",
+  "dashboard/urls.py",
+  "reports/__init__.py",
+  "reports/graphs/__init__.py",
+  "reports/graphs/bmi_change.py",
+  "reports/graphs/diaperchange_amounts.py",
+  "reports/graphs/diaperchange_intervals.py",
+  "reports/graphs/diaperchange_lifetimes.py",
+  "reports/graphs/diaperchange_types.py",
+  "reports/graphs/feeding_amounts.py",
+  "reports/graphs/feeding_duration.py",
+  "reports/graphs/feeding_intervals.py",
+  "reports/graphs/feeding_pattern.py",
+  "reports/graphs/head_circumference_change.py",
+  "reports/graphs/height_change.py",
+  "reports/graphs/medication_frequency.py",
+  "reports/graphs/medication_intervals.py",
+  "reports/graphs/pumping_amounts.py",
+  "reports/graphs/sleep_pattern.py",
+  "reports/graphs/sleep_totals.py",
+  "reports/graphs/temperature_change.py",
+  "reports/graphs/tummytime_duration.py",
+  "reports/graphs/weight_change.py",
+  "reports/migrations/__init__.py",
+  "reports/tests/__init__.py",
+  "reports/tests/graphs/__init__.py",
+  "reports/tests/graphs/tests_bmi_change.py",
+  "reports/tests/graphs/tests_diaperchange_amounts.py",
+  "reports/tests/graphs/tests_diaperchange_intervals.py",
+  "reports/tests/graphs/tests_diaperchange_lifetimes.py",
+  "reports/tests/graphs/tests_diaperchange_types.py",
+  "reports/tests/graphs/tests_feeding_amounts.py",
+  "reports/tests/graphs/tests_feeding_duration.py",
+  "reports/tests/graphs/tests_feeding_intervals.py",
+  "reports/tests/graphs/tests_feeding_pattern.py",
+  "reports/tests/graphs/tests_head_circumference_change.py",
+  "reports/tests/graphs/tests_height_change.py",
+  "reports/tests/graphs/tests_medication_frequency.py",
+  "reports/tests/graphs/tests_medication_intervals.py",
+  "reports/tests/graphs/tests_pumping_amounts.py",
+  "reports/tests/graphs/tests_sleep_pattern.py",
+  "reports/tests/graphs/tests_sleep_totals.py",
+  "reports/tests/graphs/tests_temperature_change.py",
+  "reports/tests/graphs/tests_tummytime_duration.py",
+  "reports/tests/graphs/tests_weight_change.py",
+  "reports/tests/graphs/tests_weight_height_percentiles.py",
+  "reports/tests/tests_views.py",
+  "reports/urls.py",
+  "reports/utils.py",
+  "reports/views.py"
+ ]
+}

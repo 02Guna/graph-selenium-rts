@@ -1,0 +1,112 @@
+{
+ "test": "test_search_no_results",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "b",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "h3",
+    "img",
+    "li",
+    "p",
+    "path",
+    "picture",
+    "source",
+    "span",
+    "svg",
+    "table",
+    "tbody",
+    "td",
+    "th",
+    "tr",
+    "ul"
+   ],
+   "title": "Welcome to the Wagtail Bakery!",
+   "url": "http://127.0.0.1:5002/",
+   "action": "open",
+   "label": "http://127.0.0.1:5002/",
+   "target": "http://127.0.0.1:5002/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "div",
+    "h1",
+    "p"
+   ],
+   "title": "Search results",
+   "url": "http://127.0.0.1:5002/search/?q=zzqqxx",
+   "action": "click",
+   "label": "Search",
+   "target": "http://127.0.0.1:5002/search/",
+   "user": null
+  }
+ ]
+}

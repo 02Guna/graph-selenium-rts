@@ -1,0 +1,32 @@
+{
+ "test": "test_login_page",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [
+    "next:hidden",
+    "password:password",
+    "username:text"
+   ],
+   "nav": [],
+   "tags": [
+    "a",
+    "button",
+    "div",
+    "form",
+    "h1",
+    "i",
+    "img",
+    "input",
+    "label",
+    "span"
+   ],
+   "title": "Baby Buddy",
+   "url": "http://127.0.0.1:5003/login/",
+   "action": "open",
+   "label": "http://127.0.0.1:5003/login/",
+   "target": "http://127.0.0.1:5003/login/",
+   "user": null
+  }
+ ]
+}

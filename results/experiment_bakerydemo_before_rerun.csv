@@ -1,0 +1,201 @@
+app,scenario,type,operator,changed_file,rep,config,tests_selected,tests_failed,fault_detected,time_s,preprocess_s,nav_actions,page_opens,clicks,browser_starts,logins,failed_tests
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,1,C1,22,1,1,134.0,0.0,56,25,31,22,5,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,1,C2,1,1,1,18.0,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,1,C3,1,1,1,17.4,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,1,C4,1,1,1,17.7,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,2,C4,1,1,1,17.6,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,2,C2,1,1,1,17.7,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,2,C1,22,1,1,103.9,0.0,56,25,31,22,5,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,2,C3,1,1,1,15.6,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,3,C2,1,1,1,15.9,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,3,C3,1,1,1,15.7,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,3,C4,1,1,1,15.6,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,3,C1,22,1,1,121.2,0.0,56,25,31,22,5,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,4,C3,1,1,1,17.5,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,4,C2,1,1,1,17.5,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,4,C1,22,1,1,136.7,0.0,56,25,31,22,5,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,4,C4,1,1,1,17.3,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,5,C1,22,1,1,128.2,0.0,56,25,31,22,5,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,5,C4,1,1,1,17.4,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,5,C2,1,1,1,17.7,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B01,template,Change label,bakerydemo/templates/breads/bread_page.html,5,C3,1,1,1,17.4,1.8028,3,1,2,1,0,test_bread_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,1,C2,1,1,1,19.1,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,1,C1,22,1,1,130.0,0.0,56,25,31,22,5,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,1,C3,1,1,1,19.1,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,1,C4,1,1,1,19.2,4.0778,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,2,C1,22,1,1,127.4,0.0,56,25,31,22,5,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,2,C4,1,1,1,19.3,4.0778,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,2,C3,1,1,1,19.2,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,2,C2,1,1,1,19.2,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,3,C4,1,1,1,19.2,4.0778,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,3,C1,22,1,1,124.6,0.0,56,25,31,22,5,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,3,C2,1,1,1,19.1,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,3,C3,1,1,1,18.9,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,4,C1,22,1,1,126.8,0.0,56,25,31,22,5,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,4,C3,1,1,1,19.1,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,4,C2,1,1,1,18.9,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,4,C4,1,1,1,19.1,4.0778,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,5,C4,1,1,1,18.8,4.0778,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,5,C1,22,1,1,123.5,0.0,56,25,31,22,5,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,5,C3,1,1,1,18.9,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B02,template,Change heading,bakerydemo/templates/locations/location_page.html,5,C2,1,1,1,3143.6,4.0777,3,1,2,1,0,test_location_detail
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,1,C4,3,1,1,24.4,2153.0404,8,1,7,1,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,1,C1,22,1,1,143.8,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,1,C3,3,1,1,29.5,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,1,C2,3,1,1,29.6,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,2,C1,22,1,1,147.9,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,2,C3,3,1,1,28.6,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,2,C4,3,1,1,24.4,2153.0404,8,1,7,1,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,2,C2,3,1,1,28.3,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,3,C3,3,1,1,28.5,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,3,C1,22,1,1,148.4,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,3,C4,3,1,1,25.6,2153.0404,8,1,7,1,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,3,C2,3,1,1,23.4,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,4,C1,22,1,1,114.6,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,4,C4,3,1,1,18.3,2153.0404,8,1,7,1,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,4,C3,3,1,1,23.6,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,4,C2,3,1,1,23.5,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,5,C3,3,1,1,23.8,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,5,C2,3,1,1,23.5,2153.0404,8,3,5,3,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,5,C4,3,1,1,18.3,2153.0404,8,1,7,1,0,test_blog_tag_filter
+bakerydemo,B03,template,Change heading,bakerydemo/templates/blog/blog_index_page.html,5,C1,22,1,1,103.1,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,1,C1,22,1,1,101.3,0.0,56,25,31,22,5,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,1,C3,2,1,1,17.8,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,1,C4,2,1,1,15.0,6.1592,4,1,3,1,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,1,C2,2,1,1,17.7,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,2,C1,22,1,1,101.1,0.0,56,25,31,22,5,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,2,C3,2,1,1,17.8,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,2,C2,2,1,1,17.8,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,2,C4,2,1,1,14.9,6.1592,4,1,3,1,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,3,C2,2,1,1,17.7,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,3,C1,22,1,1,102.2,0.0,56,25,31,22,5,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,3,C3,2,1,1,17.8,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,3,C4,2,1,1,15.0,6.1592,4,1,3,1,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,4,C3,2,1,1,17.8,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,4,C4,2,1,1,14.9,6.1592,4,1,3,1,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,4,C1,22,1,1,117.7,0.0,56,25,31,22,5,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,4,C2,2,1,1,20.1,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,5,C2,2,1,1,19.4,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,5,C4,2,1,1,15.9,6.1592,4,1,3,1,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,5,C3,2,1,1,19.0,6.1592,4,2,2,2,0,test_search_no_results
+bakerydemo,B04,template,Change displayed message,bakerydemo/templates/search/search_results.html,5,C1,22,1,1,105.5,0.0,56,25,31,22,5,test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,1,C2,16,2,1,84.3,5.6463,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,1,C1,22,2,1,110.9,0.0,54,25,29,22,5,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,1,C4,16,2,1,35.6,5.6465,32,1,31,1,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,1,C3,16,2,1,81.5,5.6464,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,2,C1,22,2,1,108.2,0.0,54,25,29,22,5,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,2,C2,16,2,1,85.3,5.6463,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,2,C3,16,2,1,84.4,5.6464,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,2,C4,16,2,1,44.4,5.6465,32,1,31,1,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,3,C2,16,2,1,83.7,5.6463,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,3,C1,22,2,1,112.2,0.0,54,25,29,22,5,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,3,C3,16,2,1,83.7,5.6464,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,3,C4,16,2,1,44.2,5.6465,32,1,31,1,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,4,C1,22,2,1,122.8,0.0,54,25,29,22,5,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,4,C3,16,2,1,87.9,5.6464,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,4,C4,16,2,1,45.3,5.6465,32,1,31,1,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,4,C2,16,2,1,83.3,5.6463,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,5,C4,16,2,1,44.4,5.6465,32,1,31,1,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,5,C2,16,2,1,83.4,5.6463,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,5,C3,16,2,1,83.8,5.6464,35,16,19,16,0,test_search_finds_bread test_search_no_results
+bakerydemo,B05,template,Change shared form field,bakerydemo/templates/includes/header.html,5,C1,22,2,1,113.3,0.0,54,25,29,22,5,test_search_finds_bread test_search_no_results
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,1,C1,22,2,1,115.0,0.0,55,25,30,22,5,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,1,C3,2,2,1,28.2,6.6598,4,2,2,2,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,1,C4,2,2,1,25.5,6.6598,4,1,3,1,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,1,C2,17,2,1,90.7,6.6597,41,18,23,17,1,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,2,C1,22,2,1,115.9,0.0,55,25,30,22,5,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,2,C3,2,2,1,28.1,6.6598,4,2,2,2,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,2,C4,2,2,1,25.6,6.6598,4,1,3,1,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,2,C2,17,2,1,90.2,6.6597,41,18,23,17,1,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,3,C1,22,2,1,111.5,0.0,55,25,30,22,5,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,3,C2,17,2,1,88.9,6.6597,41,18,23,17,1,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,3,C3,2,2,1,28.1,6.6598,4,2,2,2,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,3,C4,2,2,1,25.8,6.6598,4,1,3,1,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,4,C2,17,2,1,89.1,6.6597,41,18,23,17,1,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,4,C3,2,2,1,28.1,6.6598,4,2,2,2,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,4,C4,2,2,1,25.6,6.6598,4,1,3,1,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,4,C1,22,2,1,110.7,0.0,55,25,30,22,5,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,5,C3,2,2,1,28.1,6.6598,4,2,2,2,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,5,C4,2,2,1,25.7,6.6598,4,1,3,1,0,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,5,C2,17,2,1,90.1,6.6597,41,18,23,17,1,test_menu_breads test_bread_detail
+bakerydemo,B06,python,Change constant,bakerydemo/breads/models.py,5,C1,22,2,1,111.3,0.0,55,25,30,22,5,test_menu_breads test_bread_detail
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,1,C2,16,1,1,63.9,5.3516,37,16,21,16,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,1,C4,1,1,1,5.5,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,1,C1,22,1,1,92.8,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,1,C3,1,1,1,5.6,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,2,C4,1,1,1,5.6,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,2,C3,1,1,1,5.3,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,2,C1,22,1,1,97.6,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,2,C2,16,1,1,60.8,5.3516,37,16,21,16,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,3,C1,22,1,1,84.8,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,3,C4,1,1,1,4.8,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,3,C3,1,1,1,4.8,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,3,C2,16,1,1,58.1,5.3516,37,16,21,16,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,4,C2,16,1,1,60.0,5.3516,37,16,21,16,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,4,C4,1,1,1,4.8,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,4,C3,1,1,1,4.7,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,4,C1,22,1,1,84.7,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,5,C2,16,1,1,59.0,5.3516,37,16,21,16,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,5,C3,1,1,1,4.8,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,5,C1,22,1,1,87.9,0.0,56,25,31,22,5,test_blog_tag_filter
+bakerydemo,B07,python,Change query condition,bakerydemo/blog/models.py,5,C4,1,1,1,4.9,5.3518,3,1,2,1,0,test_blog_tag_filter
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,1,C4,2,2,1,25.4,2.6478,4,1,3,1,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,1,C3,2,2,1,28.8,2.6478,4,2,2,2,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,1,C2,16,2,1,79.5,2.6477,36,16,20,16,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,1,C1,22,2,1,106.0,0.0,55,25,30,22,5,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,2,C3,2,2,1,28.3,2.6478,4,2,2,2,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,2,C1,22,2,1,105.7,0.0,55,25,30,22,5,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,2,C4,2,2,1,25.7,2.6478,4,1,3,1,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,2,C2,16,2,1,79.1,2.6477,36,16,20,16,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,3,C4,2,2,1,25.5,2.6478,4,1,3,1,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,3,C3,2,2,1,28.7,2.6478,4,2,2,2,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,3,C1,22,2,1,107.6,0.0,55,25,30,22,5,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,3,C2,16,2,1,78.1,2.6477,36,16,20,16,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,4,C1,22,2,1,104.3,0.0,55,25,30,22,5,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,4,C3,2,2,1,28.3,2.6478,4,2,2,2,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,4,C4,2,2,1,25.8,2.6478,4,1,3,1,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,4,C2,16,2,1,77.9,2.6477,36,16,20,16,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,5,C4,2,2,1,25.5,2.6478,4,1,3,1,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,5,C3,2,2,1,28.1,2.6478,4,2,2,2,0,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,5,C1,22,2,1,104.1,0.0,55,25,30,22,5,test_menu_locations test_location_detail
+bakerydemo,B08,python,Change query,bakerydemo/locations/models.py,5,C2,16,2,1,79.4,2.6477,36,16,20,16,0,test_menu_locations test_location_detail
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,1,C2,2,1,1,17.7,4.841,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,1,C1,22,1,1,95.4,0.0,56,25,31,22,5,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,1,C3,2,1,1,17.5,4.8411,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,1,C4,2,1,1,14.7,4.8411,4,1,3,1,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,2,C2,2,1,1,17.9,4.841,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,2,C3,2,1,1,17.7,4.8411,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,2,C1,22,1,1,96.3,0.0,56,25,31,22,5,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,2,C4,2,1,1,14.5,4.8411,4,1,3,1,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,3,C3,2,1,1,17.4,4.8411,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,3,C1,22,1,1,96.0,0.0,56,25,31,22,5,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,3,C4,2,1,1,14.5,4.8411,4,1,3,1,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,3,C2,2,1,1,17.5,4.841,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,4,C1,22,1,1,94.9,0.0,56,25,31,22,5,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,4,C2,2,1,1,17.3,4.841,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,4,C4,2,1,1,14.7,4.8411,4,1,3,1,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,4,C3,2,1,1,18.0,4.8411,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,5,C1,22,1,1,96.2,0.0,56,25,31,22,5,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,5,C4,2,1,1,14.7,4.8411,4,1,3,1,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,5,C2,2,1,1,17.3,4.841,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B09,python,Remove operand,bakerydemo/search/views.py,5,C3,2,1,1,17.9,4.8411,4,2,2,2,0,test_search_finds_bread
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,1,C2,16,6,1,116.3,4.7243,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,1,C4,16,6,1,73.3,4.7246,23,1,22,1,0,test_menu_recipes test_recipe_detail test_about_page test_contact_form_page test_contact_form_submit test_gallery_page
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,1,C1,22,6,1,141.9,0.0,48,25,23,22,5,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,1,C3,16,6,1,116.1,4.7245,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,2,C4,16,6,1,73.6,4.7246,23,1,22,1,0,test_menu_recipes test_recipe_detail test_about_page test_contact_form_page test_contact_form_submit test_gallery_page
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,2,C3,16,6,1,115.8,4.7245,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,2,C1,22,6,1,142.8,0.0,48,25,23,22,5,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,2,C2,16,6,1,116.8,4.7243,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,3,C3,16,6,1,115.4,4.7245,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,3,C1,22,6,1,142.4,0.0,48,25,23,22,5,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,3,C2,16,6,1,115.0,4.7243,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,3,C4,16,6,1,74.2,4.7246,23,1,22,1,0,test_menu_recipes test_recipe_detail test_about_page test_contact_form_page test_contact_form_submit test_gallery_page
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,4,C1,22,6,1,142.2,0.0,48,25,23,22,5,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,4,C2,16,6,1,116.0,4.7243,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,4,C4,16,6,1,73.7,4.7246,23,1,22,1,0,test_menu_recipes test_recipe_detail test_about_page test_contact_form_page test_contact_form_submit test_gallery_page
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,4,C3,16,6,1,115.8,4.7245,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,5,C1,22,6,1,142.3,0.0,48,25,23,22,5,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,5,C2,16,6,1,115.4,4.7243,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,5,C3,16,6,1,115.7,4.7245,29,16,13,16,0,test_menu_recipes test_recipe_detail test_gallery_page test_about_page test_contact_form_page test_contact_form_submit
+bakerydemo,B10,python,Change shared query,bakerydemo/base/templatetags/navigation_tags.py,5,C4,16,6,1,73.3,4.7246,23,1,22,1,0,test_menu_recipes test_recipe_detail test_about_page test_contact_form_page test_contact_form_submit test_gallery_page

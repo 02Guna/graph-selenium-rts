@@ -1,0 +1,908 @@
+{
+ "nodes": [
+  {
+   "id": "v0",
+   "key": "auth.login#d76af8",
+   "endpoint": "auth.login",
+   "title": "Sign In",
+   "files": [
+    "app/__init__.py",
+    "app/auth/routes.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/login.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "id": "v1",
+   "key": "auth.register#aa57e5",
+   "endpoint": "auth.register",
+   "title": "Register",
+   "files": [
+    "app/__init__.py",
+    "app/auth/forms.py",
+    "app/auth/routes.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/register.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "id": "v2",
+   "key": "auth.reset_password_request#4b6afb",
+   "endpoint": "auth.reset_password_request",
+   "title": "Reset Password",
+   "files": [
+    "app/__init__.py",
+    "app/auth/routes.py",
+    "app/main/routes.py",
+    "app/templates/auth/reset_password_request.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "id": "v3",
+   "key": "main.edit_profile#c4b902",
+   "endpoint": "main.edit_profile",
+   "title": "Edit Profile",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/edit_profile.html"
+   ]
+  },
+  {
+   "id": "v4",
+   "key": "main.explore#0ad948",
+   "endpoint": "main.explore",
+   "title": "Hi, john!",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/index.html"
+   ]
+  },
+  {
+   "id": "v5",
+   "key": "main.index#cbf19b",
+   "endpoint": "main.index",
+   "title": "Hi, susan!",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/search.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/index.html"
+   ]
+  },
+  {
+   "id": "v6",
+   "key": "main.messages#0ad948",
+   "endpoint": "main.messages",
+   "title": "Messages",
+   "files": [
+    "app/__init__.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/messages.html"
+   ]
+  },
+  {
+   "id": "v7",
+   "key": "main.send_message#5fbb48",
+   "endpoint": "main.send_message",
+   "title": "Send Message to john",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/send_message.html"
+   ]
+  },
+  {
+   "id": "v8",
+   "key": "main.user#43b53b",
+   "endpoint": "main.user",
+   "title": "User: susan",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/user.html"
+   ]
+  },
+  {
+   "id": "v9",
+   "key": "main.user#bfd36a",
+   "endpoint": "main.user",
+   "title": "User: susan",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/user.html"
+   ]
+  }
+ ],
+ "edges": [
+  {
+   "source": "v0",
+   "target": "v5",
+   "label": "Sign In",
+   "kind": "test",
+   "endpoint": "auth.login",
+   "files": [
+    "app/__init__.py",
+    "app/auth/routes.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/login.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v0",
+   "target": "v0",
+   "label": "Sign In",
+   "kind": "test",
+   "endpoint": "auth.login",
+   "files": [
+    "app/__init__.py",
+    "app/auth/routes.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/login.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v0",
+   "label": "Login",
+   "kind": "menu"
+  },
+  {
+   "source": "v0",
+   "target": "v1",
+   "label": "Click to Register!",
+   "kind": "test",
+   "endpoint": "auth.register",
+   "files": [
+    "app/__init__.py",
+    "app/auth/forms.py",
+    "app/auth/routes.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/register.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v2",
+   "label": "Click to Reset It",
+   "kind": "test",
+   "endpoint": "auth.reset_password_request",
+   "files": [
+    "app/__init__.py",
+    "app/auth/routes.py",
+    "app/main/routes.py",
+    "app/templates/auth/reset_password_request.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "source": "v0",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v0",
+   "label": "Register",
+   "kind": "test",
+   "endpoint": "auth.register",
+   "files": [
+    "app/__init__.py",
+    "app/auth/forms.py",
+    "app/auth/routes.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/register.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "source": "v1",
+   "target": "v0",
+   "label": "Login",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v1",
+   "label": "Register",
+   "kind": "test",
+   "endpoint": "auth.register",
+   "files": [
+    "app/__init__.py",
+    "app/auth/forms.py",
+    "app/auth/routes.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/auth/register.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html"
+   ]
+  },
+  {
+   "source": "v1",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v1",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v2",
+   "target": "v0",
+   "label": "Login",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v3",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "main.edit_profile",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/edit_profile.html"
+   ]
+  },
+  {
+   "source": "v3",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    1",
+   "kind": "menu"
+  },
+  {
+   "source": "v3",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v8",
+   "label": "susan",
+   "kind": "test",
+   "endpoint": "main.user",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/user.html"
+   ]
+  },
+  {
+   "source": "v4",
+   "target": "v8",
+   "label": "john",
+   "kind": "test",
+   "endpoint": "main.user",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/user.html"
+   ]
+  },
+  {
+   "source": "v4",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v4",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    1",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v5",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "main.index",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/search.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/index.html"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v9",
+   "label": "Profile",
+   "kind": "test",
+   "endpoint": "main.user",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/user.html"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "test",
+   "endpoint": "main.explore",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/index.html"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v0",
+   "label": "Logout",
+   "kind": "test",
+   "endpoint": "auth.logout",
+   "files": [
+    "app/__init__.py",
+    "app/auth/routes.py",
+    "app/main/routes.py"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v6",
+   "label": "Messages",
+   "kind": "test",
+   "endpoint": "main.messages",
+   "files": [
+    "app/__init__.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/_post.html",
+    "app/templates/base.html",
+    "app/templates/messages.html"
+   ]
+  },
+  {
+   "source": "v5",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    0",
+   "kind": "menu"
+  },
+  {
+   "source": "v5",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    0",
+   "kind": "menu"
+  },
+  {
+   "source": "v6",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v8",
+   "label": "Submit",
+   "kind": "test",
+   "endpoint": "main.send_message",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/send_message.html"
+   ]
+  },
+  {
+   "source": "v7",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v7",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    1",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v8",
+   "label": "Follow",
+   "kind": "test",
+   "endpoint": "main.follow",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py"
+   ]
+  },
+  {
+   "source": "v8",
+   "target": "v8",
+   "label": "Unfollow",
+   "kind": "test",
+   "endpoint": "main.unfollow",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py"
+   ]
+  },
+  {
+   "source": "v8",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v7",
+   "label": "Send private message",
+   "kind": "test",
+   "endpoint": "main.send_message",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/send_message.html"
+   ]
+  },
+  {
+   "source": "v8",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v8",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    1",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v3",
+   "label": "Edit your profile",
+   "kind": "test",
+   "endpoint": "main.edit_profile",
+   "files": [
+    "app/__init__.py",
+    "app/main/forms.py",
+    "app/main/routes.py",
+    "app/models.py",
+    "app/templates/base.html",
+    "app/templates/bootstrap_wtf.html",
+    "app/templates/edit_profile.html"
+   ]
+  },
+  {
+   "source": "v9",
+   "target": "v5",
+   "label": "Home",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v4",
+   "label": "Explore",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v6",
+   "label": "Messages\n                \n                \n                    1",
+   "kind": "menu"
+  },
+  {
+   "source": "v9",
+   "target": "v8",
+   "label": "Profile",
+   "kind": "menu"
+  }
+ ],
+ "paths": {
+  "test_create_post": [
+   "v0",
+   "v5",
+   "v5"
+  ],
+  "test_edit_profile": [
+   "v0",
+   "v5",
+   "v9",
+   "v3",
+   "v3"
+  ],
+  "test_edit_profile_form_prefilled": [
+   "v0",
+   "v5",
+   "v9",
+   "v3"
+  ],
+  "test_explore_shows_all_posts": [
+   "v0",
+   "v5",
+   "v4"
+  ],
+  "test_follow_user": [
+   "v0",
+   "v5",
+   "v4",
+   "v8",
+   "v8"
+  ],
+  "test_home_shows_followed_posts": [
+   "v0",
+   "v5"
+  ],
+  "test_login_required_redirects": [
+   "v0"
+  ],
+  "test_login_success_shows_greeting": [
+   "v0",
+   "v5"
+  ],
+  "test_login_wrong_password": [
+   "v0",
+   "v0"
+  ],
+  "test_logout": [
+   "v0",
+   "v5",
+   "v0"
+  ],
+  "test_received_message_listed": [
+   "v0",
+   "v5",
+   "v6"
+  ],
+  "test_register": [
+   "v0",
+   "v1",
+   "v0"
+  ],
+  "test_register_duplicate_username": [
+   "v0",
+   "v1",
+   "v1"
+  ],
+  "test_register_password_mismatch": [
+   "v0",
+   "v1",
+   "v1"
+  ],
+  "test_reset_password_page": [
+   "v0",
+   "v2"
+  ],
+  "test_send_message": [
+   "v0",
+   "v5",
+   "v4",
+   "v8",
+   "v7",
+   "v8"
+  ],
+  "test_unfollow_user": [
+   "v0",
+   "v5",
+   "v4",
+   "v8",
+   "v8",
+   "v8"
+  ],
+  "test_view_messages": [
+   "v0",
+   "v5",
+   "v6"
+  ],
+  "test_view_other_profile": [
+   "v0",
+   "v5",
+   "v4",
+   "v8"
+  ],
+  "test_view_own_profile": [
+   "v0",
+   "v5",
+   "v9"
+  ]
+ },
+ "edge_paths": {
+  "test_create_post": [
+   "v0|v5|Sign In",
+   "v5|v5|Submit"
+  ],
+  "test_edit_profile": [
+   "v0|v5|Sign In",
+   "v5|v9|Profile",
+   "v9|v3|Edit your profile",
+   "v3|v3|Submit"
+  ],
+  "test_edit_profile_form_prefilled": [
+   "v0|v5|Sign In",
+   "v5|v9|Profile",
+   "v9|v3|Edit your profile"
+  ],
+  "test_explore_shows_all_posts": [
+   "v0|v5|Sign In",
+   "v5|v4|Explore"
+  ],
+  "test_follow_user": [
+   "v0|v5|Sign In",
+   "v5|v4|Explore",
+   "v4|v8|susan",
+   "v8|v8|Follow"
+  ],
+  "test_home_shows_followed_posts": [
+   "v0|v5|Sign In"
+  ],
+  "test_login_required_redirects": [],
+  "test_login_success_shows_greeting": [
+   "v0|v5|Sign In"
+  ],
+  "test_login_wrong_password": [
+   "v0|v0|Sign In"
+  ],
+  "test_logout": [
+   "v0|v5|Sign In",
+   "v5|v0|Logout"
+  ],
+  "test_received_message_listed": [
+   "v0|v5|Sign In",
+   "v5|v6|Messages"
+  ],
+  "test_register": [
+   "v0|v1|Click to Register!",
+   "v1|v0|Register"
+  ],
+  "test_register_duplicate_username": [
+   "v0|v1|Click to Register!",
+   "v1|v1|Register"
+  ],
+  "test_register_password_mismatch": [
+   "v0|v1|Click to Register!",
+   "v1|v1|Register"
+  ],
+  "test_reset_password_page": [
+   "v0|v2|Click to Reset It"
+  ],
+  "test_send_message": [
+   "v0|v5|Sign In",
+   "v5|v4|Explore",
+   "v4|v8|john",
+   "v8|v7|Send private message",
+   "v7|v8|Submit"
+  ],
+  "test_unfollow_user": [
+   "v0|v5|Sign In",
+   "v5|v4|Explore",
+   "v4|v8|john",
+   "v8|v8|Unfollow",
+   "v8|v8|Follow"
+  ],
+  "test_view_messages": [
+   "v0|v5|Sign In",
+   "v5|v6|Messages"
+  ],
+  "test_view_other_profile": [
+   "v0|v5|Sign In",
+   "v5|v4|Explore",
+   "v4|v8|john"
+  ],
+  "test_view_own_profile": [
+   "v0|v5|Sign In",
+   "v5|v9|Profile"
+  ]
+ },
+ "types": {
+  "test_create_post": "statechanging",
+  "test_edit_profile": "statechanging",
+  "test_edit_profile_form_prefilled": "readonly",
+  "test_explore_shows_all_posts": "readonly",
+  "test_follow_user": "statechanging",
+  "test_home_shows_followed_posts": "readonly",
+  "test_login_required_redirects": "readonly",
+  "test_login_success_shows_greeting": "readonly",
+  "test_login_wrong_password": "readonly",
+  "test_logout": "sessionending",
+  "test_received_message_listed": "readonly",
+  "test_register": "statechanging",
+  "test_register_duplicate_username": "readonly",
+  "test_register_password_mismatch": "readonly",
+  "test_reset_password_page": "readonly",
+  "test_send_message": "statechanging",
+  "test_unfollow_user": "statechanging",
+  "test_view_messages": "readonly",
+  "test_view_other_profile": "readonly",
+  "test_view_own_profile": "readonly"
+ },
+ "startup_only": [
+  "app/api/__init__.py",
+  "app/api/auth.py",
+  "app/api/errors.py",
+  "app/api/tokens.py",
+  "app/api/users.py",
+  "app/auth/__init__.py",
+  "app/auth/email.py",
+  "app/cli.py",
+  "app/email.py",
+  "app/errors/__init__.py",
+  "app/errors/handlers.py",
+  "app/main/__init__.py",
+  "app/tasks.py",
+  "app/translate.py"
+ ]
+}

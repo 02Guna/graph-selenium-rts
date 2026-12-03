@@ -1,0 +1,174 @@
+{
+ "test": "test_blog_post",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "b",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "h3",
+    "img",
+    "li",
+    "p",
+    "path",
+    "picture",
+    "source",
+    "span",
+    "svg",
+    "table",
+    "tbody",
+    "td",
+    "th",
+    "tr",
+    "ul"
+   ],
+   "title": "Welcome to the Wagtail Bakery!",
+   "url": "http://127.0.0.1:5002/",
+   "action": "open",
+   "label": "http://127.0.0.1:5002/",
+   "target": "http://127.0.0.1:5002/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "img",
+    "li",
+    "nav",
+    "p",
+    "picture",
+    "source",
+    "span",
+    "ul"
+   ],
+   "title": "Blog",
+   "url": "http://127.0.0.1:5002/blog/",
+   "action": "click",
+   "label": "Blog",
+   "target": "http://127.0.0.1:5002/blog/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "br",
+    "div",
+    "figcaption",
+    "figure",
+    "h1",
+    "img",
+    "p",
+    "picture",
+    "source",
+    "span"
+   ],
+   "title": "The Great Icelandic Baking Show",
+   "url": "http://127.0.0.1:5002/blog/icelandic-baking/",
+   "action": "click",
+   "label": "The Great Icelandic Baking Show",
+   "target": "http://127.0.0.1:5002/blog/icelandic-baking/",
+   "user": null
+  }
+ ]
+}

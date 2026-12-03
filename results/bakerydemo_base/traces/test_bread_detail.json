@@ -1,0 +1,174 @@
+{
+ "test": "test_bread_detail",
+ "type": "readonly",
+ "steps": [
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "b",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "h3",
+    "img",
+    "li",
+    "p",
+    "path",
+    "picture",
+    "source",
+    "span",
+    "svg",
+    "table",
+    "tbody",
+    "td",
+    "th",
+    "tr",
+    "ul"
+   ],
+   "title": "Welcome to the Wagtail Bakery!",
+   "url": "http://127.0.0.1:5002/",
+   "action": "open",
+   "label": "http://127.0.0.1:5002/",
+   "target": "http://127.0.0.1:5002/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "a",
+    "div",
+    "figure",
+    "h1",
+    "h2",
+    "img",
+    "li",
+    "p",
+    "picture",
+    "source",
+    "table",
+    "tbody",
+    "td",
+    "th",
+    "tr",
+    "ul"
+   ],
+   "title": "Breads",
+   "url": "http://127.0.0.1:5002/breads/",
+   "action": "click",
+   "label": "Breads",
+   "target": "http://127.0.0.1:5002/breads/",
+   "user": null
+  },
+  {
+   "inputs": [],
+   "nav": [
+    [
+     "Breads",
+     "/breads/"
+    ],
+    [
+     "Locations",
+     "/locations/"
+    ],
+    [
+     "Blog",
+     "/blog/"
+    ],
+    [
+     "Recipes",
+     "/recipes/"
+    ],
+    [
+     "Gallery",
+     "/gallery/"
+    ],
+    [
+     "Contact Us",
+     "/contact-us/"
+    ],
+    [
+     "About",
+     "/about/"
+    ]
+   ],
+   "tags": [
+    "div",
+    "h1",
+    "img",
+    "li",
+    "p",
+    "picture",
+    "source",
+    "ul"
+   ],
+   "title": "Anpan",
+   "url": "http://127.0.0.1:5002/breads/anpan/",
+   "action": "click",
+   "label": "Anpan",
+   "target": "http://127.0.0.1:5002/breads/anpan/",
+   "user": null
+  }
+ ]
+}

@@ -1,0 +1,201 @@
+app,scenario,type,operator,changed_file,rep,config,tests_selected,tests_failed,fault_detected,time_s,preprocess_s,nav_actions,page_opens,clicks,browser_starts,logins,failed_tests
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,1,C2,2,1,1,20.7,3.7367,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,1,C3,2,1,1,20.2,3.7365,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,1,C4,2,1,1,16.2,3.7367,8,1,7,1,1,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,1,C1,25,1,1,177.0,0.0,103,26,77,25,22,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,2,C3,2,1,1,26.8,3.7365,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,2,C2,2,1,1,27.6,3.7367,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,2,C1,25,1,1,173.2,0.0,103,26,77,25,22,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,2,C4,2,1,1,16.3,3.7367,8,1,7,1,1,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,3,C3,2,1,1,24.5,3.7365,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,3,C1,25,1,1,204.3,0.0,103,26,77,25,22,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,3,C2,2,1,1,29.2,3.7367,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,3,C4,2,1,1,22.5,3.7367,8,1,7,1,1,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,4,C2,2,1,1,28.8,3.3619,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,4,C1,25,1,1,216.9,0.0,103,26,77,25,22,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,4,C3,2,1,1,28.8,3.3617,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,4,C4,2,1,1,22.7,3.3619,8,1,7,1,1,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,5,C3,2,1,1,28.7,3.3617,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,5,C4,2,1,1,22.6,3.3619,8,1,7,1,1,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,5,C2,2,1,1,28.5,3.3619,9,2,7,2,2,test_feedings_list
+babybuddy,C01,template,Change heading,core/templates/core/feeding_list.html,5,C1,25,1,1,211.4,0.0,103,26,77,25,22,test_feedings_list
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,1,C1,25,1,1,126.5,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,1,C2,22,1,1,115.4,4.8953,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,1,C4,22,1,1,40.8,4.8958,76,1,75,1,1,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,1,C3,22,1,1,116.7,4.8952,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,2,C4,22,1,1,40.6,4.8958,76,1,75,1,1,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,2,C3,22,1,1,116.7,4.8952,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,2,C1,25,1,1,124.2,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,2,C2,22,1,1,115.8,4.8953,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,3,C4,22,1,1,40.7,4.8958,76,1,75,1,1,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,3,C1,25,1,1,124.3,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,3,C2,22,1,1,116.8,4.8953,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,3,C3,22,1,1,119.1,4.8952,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,4,C4,22,1,1,41.1,4.8958,76,1,75,1,1,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,4,C2,22,1,1,121.6,4.8953,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,4,C1,25,1,1,130.9,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,4,C3,22,1,1,121.6,4.8952,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,5,C3,22,1,1,121.3,4.8952,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,5,C1,25,1,1,131.2,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,5,C2,22,1,1,129.3,4.8953,98,22,76,22,22,test_dashboard
+babybuddy,C02,template,Change card title,dashboard/templates/cards/feeding_last.html,5,C4,22,1,1,42.9,4.8958,76,1,75,1,1,test_dashboard
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,1,C4,2,1,1,16.0,2.415,8,1,7,1,1,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,1,C1,25,1,1,131.5,0.0,103,26,77,25,22,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,1,C2,2,1,1,19.2,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,1,C3,2,1,1,19.3,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,2,C2,2,1,1,20.3,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,2,C1,25,1,1,132.0,0.0,103,26,77,25,22,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,2,C3,2,1,1,19.6,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,2,C4,2,1,1,16.5,2.415,8,1,7,1,1,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,3,C1,25,1,1,129.6,0.0,103,26,77,25,22,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,3,C3,2,1,1,19.9,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,3,C2,2,1,1,19.3,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,3,C4,2,1,1,16.4,2.415,8,1,7,1,1,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,4,C3,2,1,1,19.6,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,4,C4,2,1,1,15.9,2.415,8,1,7,1,1,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,4,C1,25,1,1,130.5,0.0,103,26,77,25,22,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,4,C2,2,1,1,19.4,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,5,C1,25,1,1,129.3,0.0,103,26,77,25,22,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,5,C3,2,1,1,20.2,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,5,C2,2,1,1,19.7,2.415,9,2,7,2,2,test_notes_list
+babybuddy,C03,template,Change heading,core/templates/core/note_list.html,5,C4,2,1,1,16.5,2.415,8,1,7,1,1,test_notes_list
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,1,C4,1,1,1,15.1,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,1,C1,25,1,1,131.8,0.0,103,26,77,25,22,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,1,C3,1,1,1,15.2,2.3999,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,1,C2,1,1,1,15.1,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,2,C4,1,1,1,15.1,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,2,C3,1,1,1,15.1,2.3999,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,2,C2,1,1,1,15.1,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,2,C1,25,1,1,132.0,0.0,103,26,77,25,22,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,3,C4,1,1,1,15.8,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,3,C2,1,1,1,15.2,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,3,C1,25,1,1,131.5,0.0,103,26,77,25,22,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,3,C3,1,1,1,15.0,2.3999,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,4,C3,1,1,1,15.2,2.3999,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,4,C4,1,1,1,15.6,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,4,C2,1,1,1,15.3,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,4,C1,25,1,1,130.9,0.0,103,26,77,25,22,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,5,C1,25,1,1,130.6,0.0,103,26,77,25,22,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,5,C2,1,1,1,15.1,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,5,C3,1,1,1,15.1,2.3999,4,1,3,1,1,test_user_settings
+babybuddy,C04,template,Change heading,babybuddy/templates/babybuddy/user_settings_form.html,5,C4,1,1,1,15.8,2.4,4,1,3,1,1,test_user_settings
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,1,C4,22,1,1,41.8,2.4965,74,1,73,1,1,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,1,C2,22,1,1,120.4,2.4961,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,1,C3,22,1,1,121.2,2.496,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,1,C1,25,1,1,131.4,0.0,102,26,76,25,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,2,C1,25,1,1,130.8,0.0,102,26,76,25,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,2,C3,22,1,1,119.0,2.496,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,2,C4,22,1,1,43.2,2.4965,74,1,73,1,1,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,2,C2,22,1,1,121.7,2.4961,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,3,C1,25,1,1,131.0,0.0,102,26,76,25,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,3,C4,22,1,1,41.6,2.4965,74,1,73,1,1,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,3,C3,22,1,1,123.2,2.496,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,3,C2,22,1,1,121.0,2.4961,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,4,C4,22,1,1,40.1,2.4965,74,1,73,1,1,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,4,C3,22,1,1,120.2,2.496,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,4,C2,22,1,1,121.9,2.4961,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,4,C1,25,1,1,131.1,0.0,102,26,76,25,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,5,C2,22,1,1,121.3,2.4961,97,22,75,22,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,5,C4,22,1,1,42.2,2.4965,74,1,73,1,1,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,5,C1,25,1,1,129.0,0.0,102,26,76,25,22,test_feedings_list
+babybuddy,C05,template,Change shared menu item,babybuddy/templates/babybuddy/nav-dropdown.html,5,C3,22,1,1,121.5,2.496,97,22,75,22,22,test_feedings_list
+babybuddy,C06,python,Change shared message,core/views.py,1,C3,7,6,1,92.6,2.5149,35,7,28,7,7,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,1,C1,25,6,1,181.9,0.0,103,26,77,25,22,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,1,C4,7,6,1,72.1,2.5152,29,1,28,1,1,test_add_sleep test_add_diaper_change test_add_feeding test_add_tummy_time test_add_weight test_add_note
+babybuddy,C06,python,Change shared message,core/views.py,1,C2,12,6,1,120.3,2.515,60,12,48,12,12,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,2,C4,7,6,1,71.8,2.5152,29,1,28,1,1,test_add_sleep test_add_diaper_change test_add_feeding test_add_tummy_time test_add_weight test_add_note
+babybuddy,C06,python,Change shared message,core/views.py,2,C2,12,6,1,122.4,2.515,60,12,48,12,12,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,2,C1,25,6,1,181.2,0.0,103,26,77,25,22,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,2,C3,7,6,1,93.5,2.5149,35,7,28,7,7,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,3,C4,7,6,1,70.1,2.5152,29,1,28,1,1,test_add_sleep test_add_diaper_change test_add_feeding test_add_tummy_time test_add_weight test_add_note
+babybuddy,C06,python,Change shared message,core/views.py,3,C1,25,6,1,183.6,0.0,103,26,77,25,22,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,3,C2,12,6,1,122.1,2.515,60,12,48,12,12,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,3,C3,7,6,1,91.9,2.5149,35,7,28,7,7,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,4,C2,12,6,1,120.8,2.515,60,12,48,12,12,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,4,C1,25,6,1,182.0,0.0,103,26,77,25,22,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,4,C3,7,6,1,95.6,2.5149,35,7,28,7,7,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,4,C4,7,6,1,71.5,2.5152,29,1,28,1,1,test_add_sleep test_add_diaper_change test_add_feeding test_add_tummy_time test_add_weight test_add_note
+babybuddy,C06,python,Change shared message,core/views.py,5,C4,7,6,1,71.9,2.5152,29,1,28,1,1,test_add_sleep test_add_diaper_change test_add_feeding test_add_tummy_time test_add_weight test_add_note
+babybuddy,C06,python,Change shared message,core/views.py,5,C2,12,6,1,123.1,2.515,60,12,48,12,12,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,5,C3,7,6,1,94.3,2.5149,35,7,28,7,7,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C06,python,Change shared message,core/views.py,5,C1,25,6,1,184.1,0.0,103,26,77,25,22,test_add_feeding test_add_sleep test_add_diaper_change test_add_tummy_time test_add_note test_add_weight
+babybuddy,C07,python,Negate condition,core/models.py,1,C2,22,4,1,151.7,2.7484,98,22,76,22,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,1,C1,25,4,1,160.6,0.0,103,26,77,25,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,1,C3,4,4,1,59.3,2.7484,20,4,16,4,4,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,1,C4,4,4,1,48.8,2.7485,17,1,16,1,1,test_add_sleep test_add_feeding_invalid_times test_add_feeding test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,2,C2,22,4,1,152.3,2.7484,98,22,76,22,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,2,C4,4,4,1,49.7,2.7485,17,1,16,1,1,test_add_sleep test_add_feeding_invalid_times test_add_feeding test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,2,C1,25,4,1,160.8,0.0,103,26,77,25,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,2,C3,4,4,1,60.7,2.7484,20,4,16,4,4,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,3,C3,4,4,1,59.6,2.7484,20,4,16,4,4,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,3,C1,25,4,1,162.2,0.0,103,26,77,25,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,3,C4,4,4,1,49.3,2.7485,17,1,16,1,1,test_add_sleep test_add_feeding_invalid_times test_add_feeding test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,3,C2,22,4,1,153.0,2.7484,98,22,76,22,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,4,C2,22,4,1,151.7,2.7484,98,22,76,22,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,4,C3,4,4,1,59.4,2.7484,20,4,16,4,4,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,4,C4,4,4,1,48.8,2.7485,17,1,16,1,1,test_add_sleep test_add_feeding_invalid_times test_add_feeding test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,4,C1,25,4,1,160.9,0.0,103,26,77,25,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,5,C1,25,4,1,161.6,0.0,103,26,77,25,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,5,C3,4,4,1,60.0,2.7484,20,4,16,4,4,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,5,C4,4,4,1,48.5,2.7485,17,1,16,1,1,test_add_sleep test_add_feeding_invalid_times test_add_feeding test_add_tummy_time
+babybuddy,C07,python,Negate condition,core/models.py,5,C2,22,4,1,152.1,2.7484,98,22,76,22,22,test_add_feeding test_add_feeding_invalid_times test_add_sleep test_add_tummy_time
+babybuddy,C08,python,Change return value,core/models.py,1,C1,25,1,1,131.3,0.0,103,26,77,25,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,1,C4,22,1,1,42.8,2.38,76,1,75,1,1,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,1,C2,22,1,1,119.0,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,1,C3,22,1,1,121.0,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,2,C4,22,1,1,42.5,2.38,76,1,75,1,1,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,2,C3,22,1,1,119.9,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,2,C1,25,1,1,130.7,0.0,103,26,77,25,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,2,C2,22,1,1,118.9,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,3,C3,22,1,1,119.1,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,3,C4,22,1,1,47.7,2.38,76,1,75,1,1,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,3,C1,25,1,1,128.9,0.0,103,26,77,25,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,3,C2,22,1,1,120.6,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,4,C2,22,1,1,120.8,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,4,C1,25,1,1,129.7,0.0,103,26,77,25,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,4,C3,22,1,1,120.5,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,4,C4,22,1,1,41.7,2.38,76,1,75,1,1,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,5,C4,22,1,1,42.7,2.38,76,1,75,1,1,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,5,C3,22,1,1,120.5,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,5,C1,25,1,1,131.7,0.0,103,26,77,25,22,test_start_timer
+babybuddy,C08,python,Change return value,core/models.py,5,C2,22,1,1,120.8,2.3798,98,22,76,22,22,test_start_timer
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,1,C2,22,1,1,111.9,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,1,C4,22,1,1,32.5,2.5458,76,1,75,1,1,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,1,C3,22,1,1,110.1,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,1,C1,25,1,1,118.9,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,2,C4,22,1,1,31.2,2.5458,76,1,75,1,1,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,2,C3,22,1,1,108.4,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,2,C1,25,1,1,121.0,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,2,C2,22,1,1,110.7,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,3,C3,22,1,1,109.7,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,3,C4,22,1,1,32.0,2.5458,76,1,75,1,1,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,3,C2,22,1,1,110.9,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,3,C1,25,1,1,119.6,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,4,C4,22,1,1,31.7,2.5458,76,1,75,1,1,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,4,C2,22,1,1,109.6,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,4,C3,22,1,1,110.4,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,4,C1,25,1,1,120.0,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,5,C4,22,1,1,32.6,2.5458,76,1,75,1,1,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,5,C3,22,1,1,109.6,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,5,C1,25,1,1,118.6,0.0,103,26,77,25,22,test_dashboard
+babybuddy,C09,python,Change query condition,dashboard/templatetags/cards.py,5,C2,22,1,1,109.8,2.5457,98,22,76,22,22,test_dashboard
+babybuddy,C10,python,Change displayed message,core/views.py,1,C3,1,1,1,18.5,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,1,C4,1,1,1,18.6,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,1,C1,25,1,1,129.0,0.0,103,26,77,25,22,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,1,C2,12,1,1,69.7,2.4977,60,12,48,12,12,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,2,C3,1,1,1,18.7,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,2,C4,1,1,1,19.1,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,2,C2,12,1,1,70.5,2.4977,60,12,48,12,12,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,2,C1,25,1,1,130.9,0.0,103,26,77,25,22,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,3,C1,25,1,1,131.2,0.0,103,26,77,25,22,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,3,C2,12,1,1,71.1,2.4977,60,12,48,12,12,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,3,C4,1,1,1,18.4,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,3,C3,1,1,1,18.5,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,4,C1,25,1,1,129.0,0.0,103,26,77,25,22,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,4,C2,12,1,1,70.0,2.4977,60,12,48,12,12,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,4,C4,1,1,1,18.9,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,4,C3,1,1,1,18.6,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,5,C4,1,1,1,19.0,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,5,C3,1,1,1,18.9,2.4977,6,1,5,1,1,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,5,C2,12,1,1,99.6,2.4977,60,12,48,12,12,test_edit_child
+babybuddy,C10,python,Change displayed message,core/views.py,5,C1,25,1,1,135.9,0.0,103,26,77,25,22,test_edit_child
